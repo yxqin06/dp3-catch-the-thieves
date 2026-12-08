@@ -1,0 +1,14 @@
+05:55:29 [consumer] alert sender consuming fraud-alerts, posting to http://8zbjmo41-data.pods.uvarc.io/alert
+05:55:29 [consumer] NVIDIA_API_KEY not set: note parser disabled, shared cards will not be excused
+05:55:29 [consumer] consuming swipes from redpanda:9092
+05:55:39 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+05:55:49 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+05:56:02 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+05:56:12 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+05:56:22 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+05:56:35 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+05:56:45 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+05:56:55 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+05:57:05 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+05:57:18 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+05:57:28 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0

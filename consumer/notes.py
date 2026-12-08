@@ -21,7 +21,7 @@ import json
 import os
 import re
 import time
-from datetime import datetime
+from datetime import datetime, timedelta
 
 import httpx
 import redis
@@ -50,9 +50,14 @@ SYSTEM_PROMPT = (
     "Reply with one JSON object and nothing else."
 )
 
+CALENDAR_DAYS = 8  # today plus the next 7 days, enough for any "through Sunday" or "back Friday"
+
 USER_PROMPT = """The note was posted at {event_time} UTC. That day is a {weekday}, {date}.
 Resolve relative dates ("today", "through Sunday", "next week") from that day. Dates without a
 year are in {year}.
+
+Calendar (use it to turn a weekday name into a date; never work out weekdays yourself):
+{calendar}
 
 Note: "{text}"
 
@@ -63,6 +68,15 @@ Reply with exactly this JSON shape:
 lat/lon are the approximate coordinates of the city. If the note gives only one date, use it for
 both start and end. If the note is not about the card being used in another city, set is_travel to
 false and everything else to null."""
+
+
+def make_calendar(day):
+    """List CALENDAR_DAYS days starting at day, one per line, e.g. 'Tue 2037-08-18 (today)'."""
+    lines = []
+    for i in range(CALENDAR_DAYS):
+        d = day + timedelta(days=i)
+        lines.append(f"{d.strftime('%a %Y-%m-%d')}{' (today)' if i == 0 else ''}")
+    return "\n".join(lines)
 
 
 class NoteParser:
@@ -82,7 +96,8 @@ class NoteParser:
             time.sleep(wait)
         day = datetime.fromisoformat(note["event_time"])
         prompt = USER_PROMPT.format(event_time=note["event_time"], weekday=day.strftime("%A"),
-                                    date=day.strftime("%Y-%m-%d"), year=day.year, text=note["text"])
+                                    date=day.strftime("%Y-%m-%d"), year=day.year,
+                                    calendar=make_calendar(day), text=note["text"])
         body = {
             "model": LLM_MODEL,
             "messages": [{"role": "system", "content": SYSTEM_PROMPT},

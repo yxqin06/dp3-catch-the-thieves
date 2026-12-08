@@ -21,6 +21,9 @@ Redis keys:
   note_pending:{id}  set while a card's note is being parsed; that card's suspects are held
   alerts:{card_id}   sorted set of this card's alert times (ms); a new alert within
                      SUPPRESS_MS of an earlier one is the same incident and is not sent
+  tiny:{card_id}     sorted set of this card's swipes under $2.00 (any channel), score = event_time
+                     (ms), member = txn_id (pattern 2, card testing)
+  ct_alerts:{card_id}  sorted set of this card's card-testing alert times (ms); suppresses repeats
 """
 
 import json
@@ -55,11 +58,15 @@ NOTE_RADIUS_KM = 100              # a swipe this close to a note's city matches 
 HOLD_SECS = 10                    # real seconds to hold a suspect while its card's note is parsed
 BATCH_SIZE = 500                  # max messages per batch
 BATCH_WAIT = 0.5                  # max real seconds to fill a batch
+TINY_AMOUNT = 2.00                # pattern 2: a "tiny" swipe is under this many dollars
+CT_MIN_SWIPES = 5                 # pattern 2: this many tiny swipes ...
+CT_WINDOW_MS = 10 * 60 * 1000     # ... within this span of simulated time is card testing
 REPORT_EVERY = 10                 # real seconds between metrics log lines
 
 # Running totals, written by the main thread and read by the reporter thread
 stats = {"messages": 0, "swipes": 0, "in_person": 0, "duplicates": 0,
-         "suspected": 0, "suppressed": 0, "excused": 0, "alerts_written": 0}
+         "suspected": 0, "suppressed": 0, "excused": 0, "alerts_written": 0,
+         "tiny": 0, "ct_suspected": 0, "ct_suppressed": 0}
 round_state = {"round_id": None}  # set from BOS; every alert carries it
 held_suspects = []                # suspects waiting (<= HOLD_SECS) for a note to finish parsing
 
@@ -86,6 +93,8 @@ def reporter():
         log(f"messages={stats['messages']} swipes={stats['swipes']} in_person={stats['in_person']} "
             f"duplicates={stats['duplicates']} suspected_travel={stats['suspected']} "
             f"suppressed={stats['suppressed']} excused={stats['excused']} held={len(held_suspects)} "
+            f"tiny={stats['tiny']} suspected_testing={stats['ct_suspected']} "
+            f"suppressed_testing={stats['ct_suppressed']} "
             f"alerts_written={stats['alerts_written']}")
 
 
@@ -308,10 +317,93 @@ def report_new_suspects(r, producer, suspects):
     producer.flush()  # deliver this batch's alerts now so the sender sees them promptly
 
 
+# ---------- Pattern 2: card testing ----------
+
+def store_tiny_and_fetch(r, tiny):
+    """
+    Add each tiny swipe to its card's time-ordered set (pipeline 7), then fetch the swipes within
+    one window on either side of it (same pipeline round trip pattern as pattern 1). Looking both
+    ways matters: a late swipe can complete a burst whose other swipes are already stored.
+    Returns a list of (card_id, neighbors), neighbors = [(ms, txn_id), ...] sorted by time.
+    """
+    pipe = r.pipeline(transaction=False)
+    for s in tiny:
+        key = f"tiny:{s['card_id']}"
+        pipe.zadd(key, {s["txn_id"]: s["ms"]})
+        pipe.expire(key, KEY_TTL)
+    for s in tiny:
+        pipe.zrangebyscore(f"tiny:{s['card_id']}", s["ms"] - CT_WINDOW_MS, s["ms"] + CT_WINDOW_MS,
+                           withscores=True)
+    lookups = pipe.execute()[2 * len(tiny):]
+    return [(s["card_id"], sorted((int(score), txn_id) for txn_id, score in raw))
+            for s, raw in zip(tiny, lookups)]
+
+
+def find_bursts(card_id, neighbors):
+    """
+    Slide over the card's tiny swipes: any CT_MIN_SWIPES in a row that fit inside CT_WINDOW_MS
+    is card testing. The burst is reported at its last swipe (the 5th), with the txn_ids in it.
+    """
+    bursts = []
+    for i in range(len(neighbors) - CT_MIN_SWIPES + 1):
+        first, last = neighbors[i], neighbors[i + CT_MIN_SWIPES - 1]
+        if last[0] - first[0] <= CT_WINDOW_MS:
+            bursts.append({"card_id": card_id, "ms": last[0],
+                           "txn_ids": [t for _, t in neighbors[i:i + CT_MIN_SWIPES]]})
+    return bursts
+
+
+def report_bursts(r, producer, bursts):
+    """
+    Send at most one alert per card per incident: skip a burst if the card already has a
+    card-testing alert within CT_WINDOW_MS (either side, since swipes arrive late).
+    """
+    if not bursts:
+        return
+    bursts.sort(key=lambda b: b["ms"])
+    pipe = r.pipeline(transaction=False)
+    for b in bursts:
+        pipe.zcount(f"ct_alerts:{b['card_id']}", b["ms"] - CT_WINDOW_MS, b["ms"] + CT_WINDOW_MS)
+    counts = pipe.execute()
+
+    accepted = {}  # card_id -> alert times accepted in this batch
+    pipe = r.pipeline(transaction=False)
+    for b, count in zip(bursts, counts):
+        stats["ct_suspected"] += 1
+        in_batch = accepted.setdefault(b["card_id"], [])
+        if count > 0 or any(abs(b["ms"] - t) <= CT_WINDOW_MS for t in in_batch):
+            stats["ct_suppressed"] += 1
+            continue
+        in_batch.append(b["ms"])
+        key = f"ct_alerts:{b['card_id']}"
+        pipe.zadd(key, {b["txn_ids"][-1]: b["ms"]})
+        pipe.expire(key, KEY_TTL)
+
+        event_time = to_iso(b["ms"])
+        log(f"SUSPECTED card_testing card={b['card_id']} event_time={event_time} "
+            f"swipes={len(b['txn_ids'])}")
+        alert = {"round_id": round_state["round_id"], "pattern": "card_testing",
+                 "card_id": b["card_id"], "txn_ids": b["txn_ids"], "event_time": event_time}
+        write_alert(producer, alert, key=b["card_id"])
+        stats["alerts_written"] += 1
+    pipe.execute()
+    producer.flush()
+
+
+def detect_card_testing(r, producer, tiny):
+    """Pattern 2 for one batch of (already de-duplicated) tiny swipes."""
+    bursts = []
+    for card_id, neighbors in store_tiny_and_fetch(r, tiny):
+        bursts += find_bursts(card_id, neighbors)
+    report_bursts(r, producer, bursts)
+
+
 def finish_round(r, producer, eos):
     """
     All swipes are processed: emit any final alerts, then write an EOS marker to fraud-alerts.
     The marker lands after every alert (one partition), so the sender knows detection is done.
+    Pattern 2 keeps no pending state: every tiny swipe is checked the moment it arrives, and all
+    late swipes arrive before EOS, so nothing is left to flush for it.
     Pattern 1's only pending state is suspects held for a note still being parsed: wait for them
     (at most HOLD_SECS) and decide them first. Later patterns flush their pending checks here too.
     """
@@ -326,7 +418,7 @@ def finish_round(r, producer, eos):
 
 
 def process_batch(r, producer, messages):
-    """Run one batch of decoded messages through the impossible-travel detector."""
+    """Run one batch of decoded messages through the impossible-travel and card-testing detectors."""
     swipes, eos = [], None
     for m in messages:
         mtype = m.get("type")
@@ -338,17 +430,23 @@ def process_batch(r, producer, messages):
             log(f"EOS total_events={m.get('total_events')} events_received={m.get('events_received')}")
         elif mtype == "swipe":
             stats["swipes"] += 1
-            if m.get("channel") == "in_person":
-                m["ms"] = to_ms(m["event_time"])
-                swipes.append(m)
+            m["ms"] = to_ms(m["event_time"])
+            swipes.append(m)
 
+    # Dedup once, on every swipe, before splitting by what each pattern needs
     if swipes:
         swipes = drop_duplicates(r, swipes)
-        stats["in_person"] += len(swipes)
-    if swipes:
-        decide(r, producer, find_suspects(r, store_and_find_pairs(r, swipes)))
+    in_person = [s for s in swipes if s.get("channel") == "in_person"]  # pattern 1
+    tiny = [s for s in swipes if s["amount"] < TINY_AMOUNT]            # pattern 2: online or in person
+    stats["in_person"] += len(in_person)
+    stats["tiny"] += len(tiny)
+
+    if in_person:
+        decide(r, producer, find_suspects(r, store_and_find_pairs(r, in_person)))
     elif held_suspects:
         decide(r, producer, [])  # no new swipes, but held suspects may be ready
+    if tiny:
+        detect_card_testing(r, producer, tiny)
 
     # EOS is handled last, after every swipe in this batch has been checked
     if eos:
@@ -391,7 +489,7 @@ def run():
     producer = make_producer(app)
     threading.Thread(target=reporter, daemon=True).start()
     threading.Thread(target=run_thread, args=("alert sender", AlertSender(log).run), daemon=True).start()
-    # threading.Thread(target=run_thread, args=("note parser", NoteParser(log).run), daemon=True).start()
+    threading.Thread(target=run_thread, args=("note parser", NoteParser(log).run), daemon=True).start()
     log(f"consuming {TOPIC_NAME} from {KAFKA_BROKER}")
 
     with app.get_consumer() as consumer:

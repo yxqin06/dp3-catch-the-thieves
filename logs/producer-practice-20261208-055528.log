@@ -1,0 +1,19 @@
+05:55:28 [producer] connected
+05:55:28 [producer] HELLO {"type":"HELLO","endpoint":"practice","student_id":"mhx7tz","server_time":"2026-12-08T05:55:28Z","status":"waiting","round_id":"20261208T060000Z","round_start":"2026-12-08T06:00:00Z","starts_in_secs":271}
+05:55:38 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+05:55:48 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+05:56:01 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+05:56:11 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+05:56:21 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+05:56:26 [producer] connection lost (WebSocketConnectionClosedException: Connection to remote host was lost.), reconnecting
+05:56:26 [producer] connected
+05:56:26 [producer] HELLO {"type":"HELLO","endpoint":"practice","student_id":"mhx7tz","server_time":"2026-12-08T05:56:28Z","status":"waiting","round_id":"20261208T060000Z","round_start":"2026-12-08T06:00:00Z","starts_in_secs":211}
+05:56:34 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+05:56:44 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+05:56:54 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+05:57:04 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+05:57:17 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+05:57:27 [producer] connection lost (WebSocketConnectionClosedException: Connection to remote host was lost.), reconnecting
+05:57:27 [producer] connected
+05:57:27 [producer] HELLO {"type":"HELLO","endpoint":"practice","student_id":"mhx7tz","server_time":"2026-12-08T05:57:29Z","status":"waiting","round_id":"20261208T060000Z","round_start":"2026-12-08T06:00:00Z","starts_in_secs":150}
+05:57:27 [producer] received=0 produced=0 delivered=0 failed=0 queued=0

@@ -1,0 +1,690 @@
+04:50:58 [consumer] alert sender consuming fraud-alerts, posting to http://8zbjmo41-data.pods.uvarc.io/alert
+04:50:58 [consumer] consuming swipes from redpanda:9092
+04:51:08 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:51:21 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:51:31 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:51:41 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:51:54 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:52:04 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:52:14 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:52:24 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:52:38 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:52:48 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:52:58 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:53:11 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:53:21 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:53:31 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:53:44 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:53:54 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:54:04 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:54:17 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:54:27 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:54:37 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:54:50 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:55:00 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:55:10 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:55:20 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:55:34 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:55:44 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:55:54 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:56:07 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:56:17 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:56:27 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:56:40 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:56:50 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:57:00 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:57:13 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:57:23 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:57:33 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:57:43 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:57:57 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:58:07 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:58:17 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:58:30 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:58:40 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:58:50 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:59:03 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:59:13 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:59:23 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:59:36 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:59:46 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:59:56 [consumer] messages=0 swipes=0 in_person=0 duplicates=0 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+04:59:58 [consumer] BOS round_id=20261208T050000Z sim_date=2033-10-27
+05:00:10 [consumer] messages=413 swipes=412 in_person=385 duplicates=1 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+05:00:20 [consumer] messages=851 swipes=849 in_person=788 duplicates=6 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+05:00:30 [consumer] messages=1326 swipes=1324 in_person=1228 duplicates=10 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+05:00:40 [consumer] messages=1784 swipes=1782 in_person=1656 duplicates=11 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=0 suspected_testing=0 suppressed_testing=0 alerts_written=0
+05:00:51 [consumer] SUSPECTED card_testing card=C-692778 event_time=2033-10-27T00:57:43.548Z swipes=5
+05:00:52 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2033-10-27T00:58:32.635Z"}
+05:00:53 [consumer] SUSPECTED card_testing card=C-954132 event_time=2033-10-27T00:59:41.774Z swipes=5
+05:00:53 [consumer] messages=2278 swipes=2276 in_person=2103 duplicates=12 suspected_travel=0 suppressed=0 excused=0 held=0 tiny=10 suspected_testing=3 suppressed_testing=1 alerts_written=2
+05:00:56 [consumer] SUSPECTED impossible_travel card=C-932963 txn=tx0b83417d7e4b event_time=2033-10-27T01:05:23.544Z speed=11,629 km/h
+05:01:02 [consumer] POST /alert alerts=2 status=200 reply={"accepted":2,"duplicates":0,"stream_time":"2033-10-27T01:17:40.751Z"}
+05:01:03 [consumer] messages=2757 swipes=2754 in_person=2544 duplicates=14 suspected_travel=1 suppressed=0 excused=0 held=0 tiny=11 suspected_testing=5 suppressed_testing=3 alerts_written=3
+05:01:13 [consumer] messages=3277 swipes=3274 in_person=3025 duplicates=16 suspected_travel=1 suppressed=0 excused=0 held=0 tiny=12 suspected_testing=5 suppressed_testing=3 alerts_written=3
+05:01:14 [consumer] SUSPECTED card_testing card=C-972482 event_time=2033-10-27T01:40:31.814Z swipes=5
+05:01:14 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2033-10-27T01:41:14.447Z"}
+05:01:26 [consumer] messages=3779 swipes=3774 in_person=3490 duplicates=18 suspected_travel=1 suppressed=0 excused=0 held=0 tiny=18 suspected_testing=12 suppressed_testing=9 alerts_written=4
+05:01:30 [consumer] SUSPECTED card_testing card=C-907068 event_time=2033-10-27T02:11:12.177Z swipes=5
+05:01:30 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2033-10-27T02:11:42.998Z"}
+05:01:36 [consumer] messages=4322 swipes=4317 in_person=3979 duplicates=21 suspected_travel=2 suppressed=1 excused=0 held=0 tiny=25 suspected_testing=19 suppressed_testing=15 alerts_written=5
+05:01:46 [consumer] messages=4854 swipes=4849 in_person=4469 duplicates=23 suspected_travel=2 suppressed=1 excused=0 held=0 tiny=25 suspected_testing=19 suppressed_testing=15 alerts_written=5
+05:01:49 [consumer] SUSPECTED impossible_travel card=C-955608 txn=tx4703f9118817 event_time=2033-10-27T03:04:35.222Z speed=3,024 km/h
+05:01:49 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2033-10-27T03:04:40.086Z"}
+05:01:58 [consumer] messages=5417 swipes=5410 in_person=4996 duplicates=27 suspected_travel=3 suppressed=1 excused=0 held=0 tiny=26 suspected_testing=19 suppressed_testing=15 alerts_written=6
+05:02:08 [consumer] messages=5971 swipes=5962 in_person=5506 duplicates=31 suspected_travel=4 suppressed=2 excused=0 held=0 tiny=26 suspected_testing=19 suppressed_testing=15 alerts_written=6
+05:02:18 [consumer] messages=6578 swipes=6567 in_person=6066 duplicates=35 suspected_travel=4 suppressed=2 excused=0 held=0 tiny=26 suspected_testing=19 suppressed_testing=15 alerts_written=6
+05:02:32 [consumer] messages=7198 swipes=7186 in_person=6635 duplicates=37 suspected_travel=4 suppressed=2 excused=0 held=0 tiny=27 suspected_testing=19 suppressed_testing=15 alerts_written=6
+05:02:42 [consumer] messages=7795 swipes=7782 in_person=7187 duplicates=39 suspected_travel=4 suppressed=2 excused=0 held=0 tiny=27 suspected_testing=19 suppressed_testing=15 alerts_written=6
+05:02:52 [consumer] messages=8440 swipes=8427 in_person=7787 duplicates=40 suspected_travel=4 suppressed=2 excused=0 held=0 tiny=27 suspected_testing=19 suppressed_testing=15 alerts_written=6
+05:02:59 [consumer] SUSPECTED impossible_travel card=C-885698 txn=tx5392d28e1ad9 event_time=2033-10-27T05:24:17.715Z speed=4,896 km/h
+05:02:59 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2033-10-27T05:24:30.500Z"}
+05:03:02 [consumer] messages=9067 swipes=9053 in_person=8360 duplicates=43 suspected_travel=5 suppressed=2 excused=0 held=0 tiny=27 suspected_testing=19 suppressed_testing=15 alerts_written=7
+05:03:15 [consumer] messages=9745 swipes=9730 in_person=8972 duplicates=48 suspected_travel=6 suppressed=3 excused=0 held=0 tiny=27 suspected_testing=19 suppressed_testing=15 alerts_written=7
+05:03:25 [consumer] messages=10403 swipes=10386 in_person=9576 duplicates=48 suspected_travel=6 suppressed=3 excused=0 held=0 tiny=27 suspected_testing=19 suppressed_testing=15 alerts_written=7
+05:03:35 [consumer] messages=11121 swipes=11103 in_person=10241 duplicates=48 suspected_travel=6 suppressed=3 excused=0 held=0 tiny=31 suspected_testing=19 suppressed_testing=15 alerts_written=7
+05:03:37 [consumer] SUSPECTED card_testing card=C-233810 event_time=2033-10-27T06:05:12.225Z swipes=5
+05:03:37 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2033-10-27T06:05:25.405Z"}
+05:03:48 [consumer] messages=11810 swipes=11792 in_person=10864 duplicates=53 suspected_travel=6 suppressed=3 excused=0 held=0 tiny=36 suspected_testing=31 suppressed_testing=26 alerts_written=8
+05:03:58 [consumer] messages=12557 swipes=12537 in_person=11529 duplicates=59 suspected_travel=6 suppressed=3 excused=0 held=0 tiny=36 suspected_testing=31 suppressed_testing=26 alerts_written=8
+05:04:08 [consumer] messages=13285 swipes=13265 in_person=12202 duplicates=65 suspected_travel=6 suppressed=3 excused=0 held=0 tiny=36 suspected_testing=31 suppressed_testing=26 alerts_written=8
+05:04:21 [consumer] messages=14065 swipes=14043 in_person=12921 duplicates=71 suspected_travel=7 suppressed=4 excused=0 held=0 tiny=42 suspected_testing=31 suppressed_testing=26 alerts_written=8
+05:04:31 [consumer] messages=14828 swipes=14802 in_person=13636 duplicates=73 suspected_travel=7 suppressed=4 excused=0 held=0 tiny=51 suspected_testing=31 suppressed_testing=26 alerts_written=8
+05:04:41 [consumer] messages=15651 swipes=15624 in_person=14396 duplicates=80 suspected_travel=7 suppressed=4 excused=0 held=0 tiny=65 suspected_testing=31 suppressed_testing=26 alerts_written=8
+05:04:54 [consumer] messages=16452 swipes=16424 in_person=15136 duplicates=83 suspected_travel=7 suppressed=4 excused=0 held=0 tiny=72 suspected_testing=31 suppressed_testing=26 alerts_written=8
+05:05:04 [consumer] messages=17320 swipes=17292 in_person=15937 duplicates=91 suspected_travel=7 suppressed=4 excused=0 held=0 tiny=79 suspected_testing=31 suppressed_testing=26 alerts_written=8
+05:05:14 [consumer] messages=18159 swipes=18129 in_person=16714 duplicates=95 suspected_travel=7 suppressed=4 excused=0 held=0 tiny=90 suspected_testing=31 suppressed_testing=26 alerts_written=8
+05:05:24 [consumer] messages=19062 swipes=19032 in_person=17552 duplicates=97 suspected_travel=7 suppressed=4 excused=0 held=0 tiny=101 suspected_testing=31 suppressed_testing=26 alerts_written=8
+05:05:38 [consumer] messages=19984 swipes=19953 in_person=18398 duplicates=98 suspected_travel=7 suppressed=4 excused=0 held=0 tiny=118 suspected_testing=31 suppressed_testing=26 alerts_written=8
+05:05:48 [consumer] messages=20887 swipes=20856 in_person=19229 duplicates=103 suspected_travel=7 suppressed=4 excused=0 held=0 tiny=131 suspected_testing=31 suppressed_testing=26 alerts_written=8
+05:05:58 [consumer] messages=21861 swipes=21829 in_person=20129 duplicates=104 suspected_travel=7 suppressed=4 excused=0 held=0 tiny=147 suspected_testing=31 suppressed_testing=26 alerts_written=8
+05:06:11 [consumer] messages=22808 swipes=22776 in_person=21007 duplicates=108 suspected_travel=7 suppressed=4 excused=0 held=0 tiny=169 suspected_testing=31 suppressed_testing=26 alerts_written=8
+05:06:11 [consumer] SUSPECTED card_testing card=C-059697 event_time=2033-10-27T07:36:37.413Z swipes=5
+05:06:11 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2033-10-27T07:36:53.304Z"}
+05:06:17 [consumer] SUSPECTED card_testing card=C-270429 event_time=2033-10-27T07:40:16.434Z swipes=5
+05:06:21 [consumer] messages=23826 swipes=23794 in_person=21931 duplicates=113 suspected_travel=7 suppressed=4 excused=0 held=0 tiny=195 suspected_testing=44 suppressed_testing=37 alerts_written=10
+05:06:22 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2033-10-27T07:42:58.879Z"}
+05:06:31 [consumer] messages=24824 swipes=24790 in_person=22854 duplicates=115 suspected_travel=7 suppressed=4 excused=0 held=0 tiny=208 suspected_testing=44 suppressed_testing=37 alerts_written=10
+05:06:44 [consumer] SUSPECTED impossible_travel card=C-162646 txn=txce401bd7c044 event_time=2033-10-27T07:53:56.576Z speed=9,692 km/h
+05:06:44 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2033-10-27T07:55:08.219Z"}
+05:06:44 [consumer] messages=25895 swipes=25861 in_person=23834 duplicates=120 suspected_travel=8 suppressed=4 excused=0 held=0 tiny=227 suspected_testing=44 suppressed_testing=37 alerts_written=11
+05:06:54 [consumer] messages=26529 swipes=26493 in_person=24415 duplicates=123 suspected_travel=8 suppressed=4 excused=0 held=0 tiny=235 suspected_testing=44 suppressed_testing=37 alerts_written=11
+05:07:03 [consumer] SUSPECTED card_testing card=C-420693 event_time=2033-10-27T08:06:37.431Z swipes=5
+05:07:03 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2033-10-27T08:06:43.347Z"}
+05:07:04 [consumer] messages=28072 swipes=28036 in_person=25809 duplicates=131 suspected_travel=8 suppressed=4 excused=0 held=0 tiny=260 suspected_testing=45 suppressed_testing=37 alerts_written=12
+05:07:05 [consumer] SUSPECTED card_testing card=C-392034 event_time=2033-10-27T08:07:38.048Z swipes=5
+05:07:07 [consumer] SUSPECTED impossible_travel card=C-556169 txn=txaf7deaf44896 event_time=2033-10-27T08:02:50.984Z speed=8,153 km/h
+05:07:10 [consumer] SUSPECTED impossible_travel card=C-525241 txn=tx3e3ae2da41b2 event_time=2033-10-27T07:58:06.507Z speed=8,857 km/h
+05:07:14 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2033-10-27T08:11:11.388Z"}
+05:07:17 [consumer] messages=29154 swipes=29174 in_person=26863 duplicates=137 suspected_travel=10 suppressed=4 excused=0 held=0 tiny=281 suspected_testing=53 suppressed_testing=44 alerts_written=15
+05:07:27 [consumer] messages=30330 swipes=30291 in_person=27874 duplicates=142 suspected_travel=10 suppressed=4 excused=0 held=0 tiny=305 suspected_testing=53 suppressed_testing=44 alerts_written=15
+05:07:28 [consumer] SUSPECTED card_testing card=C-664523 event_time=2033-10-27T08:18:57.865Z swipes=5
+05:07:29 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2033-10-27T08:19:14.763Z"}
+05:07:30 [consumer] SUSPECTED card_testing card=C-464496 event_time=2033-10-27T08:19:51.205Z swipes=5
+05:07:31 [consumer] SUSPECTED impossible_travel card=C-099554 txn=tx0082650ec347 event_time=2033-10-27T08:20:26.013Z speed=4,916 km/h
+05:07:37 [consumer] SUSPECTED card_testing card=C-089953 event_time=2033-10-27T08:23:45.108Z swipes=5
+05:07:37 [consumer] messages=31538 swipes=31498 in_person=28967 duplicates=152 suspected_travel=11 suppressed=4 excused=0 held=0 tiny=333 suspected_testing=61 suppressed_testing=49 alerts_written=19
+05:07:39 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2033-10-27T08:25:16.869Z"}
+05:07:50 [consumer] messages=32716 swipes=32675 in_person=30034 duplicates=158 suspected_travel=11 suppressed=4 excused=0 held=0 tiny=347 suspected_testing=63 suppressed_testing=51 alerts_written=19
+05:08:00 [consumer] messages=33980 swipes=33939 in_person=31198 duplicates=164 suspected_travel=12 suppressed=5 excused=0 held=0 tiny=360 suspected_testing=63 suppressed_testing=51 alerts_written=19
+05:08:02 [consumer] SUSPECTED impossible_travel card=C-408944 txn=tx90a98c548d89 event_time=2033-10-27T08:32:27.694Z speed=7,032 km/h
+05:08:02 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2033-10-27T08:37:48.527Z"}
+05:08:04 [consumer] SUSPECTED card_testing card=C-680002 event_time=2033-10-27T08:39:09.579Z swipes=5
+05:08:05 [consumer] SUSPECTED impossible_travel card=C-513199 txn=tx1203281db691 event_time=2033-10-27T08:39:52.189Z speed=3,837 km/h
+05:08:09 [consumer] SUSPECTED impossible_travel card=C-347961 txn=tx6a6edf83a3c4 event_time=2033-10-27T08:42:33.968Z speed=5,276 km/h
+05:08:10 [consumer] messages=35223 swipes=35181 in_person=32328 duplicates=168 suspected_travel=17 suppressed=7 excused=0 held=0 tiny=372 suspected_testing=69 suppressed_testing=56 alerts_written=23
+05:08:12 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2033-10-27T08:44:40.945Z"}
+05:08:20 [consumer] messages=36496 swipes=36451 in_person=33490 duplicates=176 suspected_travel=18 suppressed=8 excused=0 held=0 tiny=375 suspected_testing=69 suppressed_testing=56 alerts_written=23
+05:08:34 [consumer] messages=37837 swipes=37790 in_person=34723 duplicates=185 suspected_travel=18 suppressed=8 excused=0 held=0 tiny=386 suspected_testing=69 suppressed_testing=56 alerts_written=23
+05:08:39 [consumer] SUSPECTED impossible_travel card=C-021599 txn=txae17096b4abf event_time=2033-10-27T09:01:21.070Z speed=8,479 km/h
+05:08:40 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2033-10-27T09:01:27.128Z"}
+05:08:42 [consumer] SUSPECTED impossible_travel card=C-442253 txn=txc6fefd71bf47 event_time=2033-10-27T09:02:49.614Z speed=12,869 km/h
+05:08:44 [consumer] messages=39239 swipes=39187 in_person=36006 duplicates=191 suspected_travel=21 suppressed=9 excused=0 held=0 tiny=398 suspected_testing=69 suppressed_testing=56 alerts_written=25
+05:08:47 [consumer] SUSPECTED impossible_travel card=C-383635 txn=tx8cb1fac8753e event_time=2033-10-27T09:07:12.424Z speed=3,522 km/h
+05:08:50 [consumer] POST /alert alerts=2 status=200 reply={"accepted":2,"duplicates":0,"stream_time":"2033-10-27T09:09:21.241Z"}
+05:08:50 [consumer] SUSPECTED card_testing card=C-334830 event_time=2033-10-27T09:09:19.547Z swipes=5
+05:08:50 [consumer] SUSPECTED card_testing card=C-497685 event_time=2033-10-27T09:09:33.796Z swipes=5
+05:08:54 [consumer] messages=40605 swipes=40552 in_person=37248 duplicates=195 suspected_travel=22 suppressed=9 excused=0 held=0 tiny=415 suspected_testing=80 suppressed_testing=65 alerts_written=28
+05:09:01 [consumer] POST /alert alerts=2 status=200 reply={"accepted":2,"duplicates":0,"stream_time":"2033-10-27T09:15:43.143Z"}
+05:09:07 [consumer] messages=42067 swipes=42012 in_person=38582 duplicates=204 suspected_travel=24 suppressed=11 excused=0 held=0 tiny=425 suspected_testing=80 suppressed_testing=65 alerts_written=28
+05:09:10 [consumer] SUSPECTED impossible_travel card=C-095463 txn=txc69f754751d5 event_time=2033-10-27T09:23:06.230Z speed=5,684 km/h
+05:09:11 [consumer] SUSPECTED impossible_travel card=C-776247 txn=txd2dc2f48b200 event_time=2033-10-27T09:23:35.917Z speed=6,843 km/h
+05:09:11 [consumer] POST /alert alerts=2 status=200 reply={"accepted":2,"duplicates":0,"stream_time":"2033-10-27T09:24:27.483Z"}
+05:09:13 [consumer] SUSPECTED impossible_travel card=C-081366 txn=tx3954e2c5e55e event_time=2033-10-27T09:15:59.911Z speed=2,611 km/h
+05:09:15 [consumer] SUSPECTED card_testing card=C-539702 event_time=2033-10-27T09:22:11.691Z swipes=5
+05:09:16 [consumer] SUSPECTED impossible_travel card=C-254211 txn=tx7b851cf0d4f5 event_time=2033-10-27T09:26:32.380Z speed=5,767 km/h
+05:09:17 [consumer] SUSPECTED card_testing card=C-969663 event_time=2033-10-27T09:16:13.504Z swipes=5
+05:09:17 [consumer] messages=43492 swipes=43436 in_person=39871 duplicates=209 suspected_travel=29 suppressed=12 excused=0 held=0 tiny=433 suspected_testing=82 suppressed_testing=65 alerts_written=34
+05:09:22 [consumer] POST /alert alerts=4 status=200 reply={"accepted":4,"duplicates":0,"stream_time":"2033-10-27T09:32:46.755Z"}
+05:09:26 [consumer] SUSPECTED impossible_travel card=C-536741 txn=tx270ca9050d85 event_time=2033-10-27T09:36:01.324Z speed=8,357 km/h
+05:09:27 [consumer] messages=45042 swipes=44983 in_person=41309 duplicates=218 suspected_travel=33 suppressed=15 excused=0 held=0 tiny=434 suspected_testing=82 suppressed_testing=65 alerts_written=35
+05:09:28 [consumer] SUSPECTED impossible_travel card=C-547944 txn=txb5d9108a0f8d event_time=2033-10-27T09:38:18.351Z speed=4,164 km/h
+05:09:32 [consumer] POST /alert alerts=2 status=200 reply={"accepted":2,"duplicates":0,"stream_time":"2033-10-27T09:41:38.240Z"}
+05:09:32 [consumer] SUSPECTED card_testing card=C-744051 event_time=2033-10-27T09:41:23.117Z swipes=5
+05:09:40 [consumer] messages=46508 swipes=46448 in_person=42633 duplicates=229 suspected_travel=35 suppressed=16 excused=0 held=0 tiny=441 suspected_testing=88 suppressed_testing=70 alerts_written=37
+05:09:42 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2033-10-27T09:47:54.556Z"}
+05:09:43 [consumer] SUSPECTED impossible_travel card=C-120066 txn=txdf7efc654b86 event_time=2033-10-27T09:34:08.866Z speed=37,327 km/h
+05:09:50 [consumer] messages=48122 swipes=48061 in_person=44113 duplicates=240 suspected_travel=38 suppressed=18 excused=0 held=0 tiny=445 suspected_testing=92 suppressed_testing=74 alerts_written=38
+05:09:52 [consumer] SUSPECTED card_testing card=C-857324 event_time=2033-10-27T09:55:59.932Z swipes=5
+05:09:52 [consumer] POST /alert alerts=2 status=200 reply={"accepted":2,"duplicates":0,"stream_time":"2033-10-27T09:56:46.780Z"}
+05:09:55 [consumer] SUSPECTED impossible_travel card=C-550056 txn=tx83845a913e16 event_time=2033-10-27T09:58:44.185Z speed=10,398 km/h
+05:10:00 [consumer] messages=49705 swipes=49642 in_person=45570 duplicates=246 suspected_travel=41 suppressed=20 excused=0 held=0 tiny=448 suspected_testing=93 suppressed_testing=74 alerts_written=40
+05:10:01 [consumer] SUSPECTED impossible_travel card=C-735779 txn=tx6faa04147572 event_time=2033-10-27T10:04:59.127Z speed=7,448 km/h
+05:10:03 [consumer] POST /alert alerts=2 status=200 reply={"accepted":2,"duplicates":0,"stream_time":"2033-10-27T10:06:47.772Z"}
+05:10:13 [consumer] messages=51390 swipes=51326 in_person=47112 duplicates=253 suspected_travel=43 suppressed=21 excused=0 held=0 tiny=449 suspected_testing=93 suppressed_testing=74 alerts_written=41
+05:10:17 [consumer] SUSPECTED impossible_travel card=C-328371 txn=tx410eaf020eeb event_time=2033-10-27T10:17:04.107Z speed=9,053 km/h
+05:10:17 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2033-10-27T10:17:21.711Z"}
+05:10:19 [consumer] SUSPECTED impossible_travel card=C-587032 txn=txc17859f46787 event_time=2033-10-27T10:18:42.484Z speed=6,117 km/h
+05:10:23 [consumer] messages=53043 swipes=52979 in_person=48654 duplicates=256 suspected_travel=49 suppressed=25 excused=0 held=0 tiny=450 suspected_testing=93 suppressed_testing=74 alerts_written=43
+05:10:25 [consumer] SUSPECTED impossible_travel card=C-778948 txn=tx140e7872c449 event_time=2033-10-27T10:23:56.360Z speed=1,348 km/h
+05:10:25 [consumer] SUSPECTED impossible_travel card=C-871850 txn=txef1e2f3167ce event_time=2033-10-27T10:23:56.775Z speed=12,444 km/h
+05:10:27 [consumer] SUSPECTED impossible_travel card=C-767557 txn=txb8d38b5ad816 event_time=2033-10-27T10:26:09.107Z speed=5,077 km/h
+05:10:28 [consumer] POST /alert alerts=4 status=200 reply={"accepted":4,"duplicates":0,"stream_time":"2033-10-27T10:27:06.987Z"}
+05:10:33 [consumer] messages=54853 swipes=54789 in_person=50310 duplicates=268 suspected_travel=55 suppressed=28 excused=0 held=0 tiny=452 suspected_testing=93 suppressed_testing=74 alerts_written=46
+05:10:37 [consumer] SUSPECTED impossible_travel card=C-307404 txn=tx19884f95456a event_time=2033-10-27T10:37:06.802Z speed=7,100 km/h
+05:10:38 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2033-10-27T10:37:53.002Z"}
+05:10:41 [consumer] SUSPECTED impossible_travel card=C-076720 txn=tx073c616f0768 event_time=2033-10-27T10:40:53.405Z speed=5,333 km/h
+05:10:43 [consumer] messages=56597 swipes=56532 in_person=51931 duplicates=273 suspected_travel=65 suppressed=36 excused=0 held=0 tiny=460 suspected_testing=93 suppressed_testing=74 alerts_written=48
+05:10:44 [consumer] SUSPECTED impossible_travel card=C-400665 txn=txe1bf7c29c969 event_time=2033-10-27T10:43:31.405Z speed=6,985 km/h
+05:10:48 [consumer] POST /alert alerts=2 status=200 reply={"accepted":2,"duplicates":0,"stream_time":"2033-10-27T10:44:52.308Z"}
+05:10:49 [consumer] SUSPECTED card_testing card=C-156417 event_time=2033-10-27T10:42:14.119Z swipes=5
+05:10:49 [consumer] SUSPECTED impossible_travel card=C-344813 txn=tx0b93e779621b event_time=2033-10-27T10:45:53.296Z speed=5,934 km/h
+05:10:49 [consumer] SUSPECTED card_testing card=C-859503 event_time=2033-10-27T10:45:39.349Z swipes=5
+05:10:51 [consumer] SUSPECTED card_testing card=C-985444 event_time=2033-10-27T10:47:53.363Z swipes=5
+05:10:53 [consumer] SUSPECTED impossible_travel card=C-712700 txn=txe1701db2165c event_time=2033-10-27T10:50:30.557Z speed=10,013 km/h
+05:10:54 [consumer] SUSPECTED card_testing card=C-075640 event_time=2033-10-27T10:51:07.884Z swipes=5
+05:10:56 [consumer] SUSPECTED card_testing card=C-541057 event_time=2033-10-27T10:53:23.492Z swipes=5
+05:10:57 [consumer] messages=58408 swipes=58342 in_person=53569 duplicates=283 suspected_travel=73 suppressed=41 excused=0 held=0 tiny=481 suspected_testing=110 suppressed_testing=86 alerts_written=56
+05:10:58 [consumer] POST /alert alerts=7 status=200 reply={"accepted":7,"duplicates":0,"stream_time":"2033-10-27T10:56:01.229Z"}
+05:11:01 [consumer] SUSPECTED impossible_travel card=C-868032 txn=tx6fe277602d4c event_time=2033-10-27T10:58:25.520Z speed=4,654 km/h
+05:11:03 [consumer] SUSPECTED impossible_travel card=C-393481 txn=txcbd144ea95b8 event_time=2033-10-27T11:00:11.827Z speed=6,617 km/h
+05:11:07 [consumer] messages=60253 swipes=60187 in_person=55278 duplicates=289 suspected_travel=81 suppressed=47 excused=0 held=0 tiny=484 suspected_testing=115 suppressed_testing=91 alerts_written=58
+05:11:08 [consumer] SUSPECTED impossible_travel card=C-381333 txn=tx341e12a88673 event_time=2033-10-27T11:04:48.791Z speed=3,181 km/h
+05:11:09 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2033-10-27T11:06:26.136Z"}
+05:11:09 [consumer] SUSPECTED impossible_travel card=C-945194 txn=tx789a41d58c3e event_time=2033-10-27T11:06:17.845Z speed=3,869 km/h
+05:11:12 [consumer] SUSPECTED impossible_travel card=C-833970 txn=txc2780d164208 event_time=2033-10-27T11:09:08.578Z speed=11,967 km/h
+05:11:13 [consumer] SUSPECTED card_testing card=C-088620 event_time=2033-10-27T11:10:28.637Z swipes=5
+05:11:17 [consumer] messages=62237 swipes=62170 in_person=57094 duplicates=301 suspected_travel=88 suppressed=51 excused=0 held=0 tiny=492 suspected_testing=121 suppressed_testing=96 alerts_written=62
+05:11:18 [consumer] SUSPECTED impossible_travel card=C-082219 txn=txf94acc9e8b72 event_time=2033-10-27T11:15:32.042Z speed=6,820 km/h
+05:11:19 [consumer] POST /alert alerts=4 status=200 reply={"accepted":4,"duplicates":0,"stream_time":"2033-10-27T11:16:52.838Z"}
+05:11:26 [consumer] SUSPECTED impossible_travel card=C-936456 txn=tx9862bf4238f5 event_time=2033-10-27T11:19:46.918Z speed=8,790 km/h
+05:11:28 [consumer] SUSPECTED impossible_travel card=C-081366 txn=txcda466490fcd event_time=2033-10-27T11:21:32.078Z speed=3,975 km/h
+05:11:28 [consumer] SUSPECTED impossible_travel card=C-128638 txn=txf97f5800c67f event_time=2033-10-27T11:22:06.837Z speed=16,590 km/h
+05:11:30 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2033-10-27T11:23:46.541Z"}
+05:11:30 [consumer] messages=64211 swipes=64143 in_person=58915 duplicates=310 suspected_travel=96 suppressed=55 excused=0 held=0 tiny=494 suspected_testing=125 suppressed_testing=100 alerts_written=66
+05:11:34 [consumer] SUSPECTED impossible_travel card=C-654453 txn=tx6701b5d2b6f9 event_time=2033-10-27T11:27:55.227Z speed=15,455 km/h
+05:11:40 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2033-10-27T11:34:33.632Z"}
+05:11:40 [consumer] SUSPECTED impossible_travel card=C-120066 txn=txe24c55f55f7a event_time=2033-10-27T11:34:11.176Z speed=18,300 km/h
+05:11:40 [consumer] messages=66200 swipes=66132 in_person=60725 duplicates=329 suspected_travel=104 suppressed=61 excused=0 held=0 tiny=499 suspected_testing=125 suppressed_testing=100 alerts_written=68
+05:11:42 [consumer] SUSPECTED card_testing card=C-803544 event_time=2033-10-27T11:35:58.014Z swipes=5
+05:11:45 [consumer] SUSPECTED card_testing card=C-373159 event_time=2033-10-27T11:40:02.456Z swipes=5
+05:11:46 [consumer] SUSPECTED card_testing card=C-949528 event_time=2033-10-27T11:40:52.022Z swipes=5
+05:11:47 [consumer] SUSPECTED impossible_travel card=C-123681 txn=tx4f0479e741af event_time=2033-10-27T11:41:41.383Z speed=10,337 km/h
+05:11:47 [consumer] SUSPECTED impossible_travel card=C-597182 txn=txb46a01c6f1c6 event_time=2033-10-27T11:41:58.887Z speed=19,904 km/h
+05:11:50 [consumer] messages=68227 swipes=68159 in_person=62570 duplicates=342 suspected_travel=115 suppressed=70 excused=0 held=0 tiny=519 suspected_testing=136 suppressed_testing=108 alerts_written=73
+05:11:50 [consumer] POST /alert alerts=6 status=200 reply={"accepted":6,"duplicates":0,"stream_time":"2033-10-27T11:45:49.271Z"}
+05:11:52 [consumer] SUSPECTED impossible_travel card=C-442253 txn=txbe7a766db693 event_time=2033-10-27T11:47:08.085Z speed=9,401 km/h
+05:11:54 [consumer] SUSPECTED impossible_travel card=C-393340 txn=tx49848d8e2935 event_time=2033-10-27T11:46:15.790Z speed=9,582 km/h
+05:12:00 [consumer] POST /alert alerts=2 status=200 reply={"accepted":2,"duplicates":0,"stream_time":"2033-10-27T11:53:07.603Z"}
+05:12:01 [consumer] SUSPECTED card_testing card=C-826076 event_time=2033-10-27T11:53:09.990Z swipes=5
+05:12:01 [consumer] SUSPECTED card_testing card=C-486811 event_time=2033-10-27T11:53:44.386Z swipes=5
+05:12:02 [consumer] SUSPECTED impossible_travel card=C-562371 txn=tx219b082a0041 event_time=2033-10-27T11:54:18.936Z speed=11,878 km/h
+05:12:03 [consumer] messages=70311 swipes=70243 in_person=64459 duplicates=352 suspected_travel=125 suppressed=77 excused=0 held=0 tiny=566 suspected_testing=148 suppressed_testing=118 alerts_written=78
+05:12:04 [consumer] SUSPECTED card_testing card=C-366694 event_time=2033-10-27T11:52:15.790Z swipes=5
+05:12:06 [consumer] SUSPECTED impossible_travel card=C-676924 txn=txa0fded9aa49c event_time=2033-10-27T11:58:31.738Z speed=5,803 km/h
+05:12:10 [consumer] SUSPECTED impossible_travel card=C-479399 txn=tx15f1d93669a7 event_time=2033-10-27T12:02:33.492Z speed=4,760 km/h
+05:12:10 [consumer] POST /alert alerts=6 status=200 reply={"accepted":6,"duplicates":0,"stream_time":"2033-10-27T12:03:24.674Z"}
+05:12:12 [consumer] SUSPECTED card_testing card=C-044239 event_time=2033-10-27T12:04:46.235Z swipes=5
+05:12:13 [consumer] SUSPECTED impossible_travel card=C-536741 txn=txcb9c1b1cc101 event_time=2033-10-27T12:05:39.649Z speed=11,107 km/h
+05:12:13 [consumer] messages=72451 swipes=72382 in_person=66404 duplicates=365 suspected_travel=133 suppressed=82 excused=0 held=0 tiny=605 suspected_testing=160 suppressed_testing=128 alerts_written=83
+05:12:20 [consumer] SUSPECTED impossible_travel card=C-943733 txn=txe29a34fd1aed event_time=2033-10-27T12:11:55.611Z speed=8,565 km/h
+05:12:21 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2033-10-27T12:13:24.339Z"}
+05:12:21 [consumer] SUSPECTED impossible_travel card=C-383635 txn=txdf2813bcd43a event_time=2033-10-27T12:13:51.883Z speed=3,577 km/h
+05:12:22 [consumer] SUSPECTED impossible_travel card=C-776247 txn=txd96151dfbb51 event_time=2033-10-27T12:14:40.914Z speed=4,703 km/h
+05:12:23 [consumer] SUSPECTED card_testing card=C-009679 event_time=2033-10-27T12:15:53.797Z swipes=5
+05:12:23 [consumer] messages=74754 swipes=74684 in_person=68471 duplicates=373 suspected_travel=138 suppressed=84 excused=0 held=0 tiny=640 suspected_testing=165 suppressed_testing=132 alerts_written=87
+05:12:29 [consumer] SUSPECTED impossible_travel card=C-318728 txn=tx9c1080e7f87e event_time=2033-10-27T12:21:16.790Z speed=7,867 km/h
+05:12:34 [consumer] POST /alert alerts=4 status=200 reply={"accepted":4,"duplicates":0,"stream_time":"2033-10-27T12:23:50.975Z"}
+05:12:37 [consumer] messages=76971 swipes=76900 in_person=70487 duplicates=380 suspected_travel=147 suppressed=92 excused=0 held=0 tiny=678 suspected_testing=165 suppressed_testing=132 alerts_written=88
+05:12:38 [consumer] SUSPECTED card_testing card=C-492075 event_time=2033-10-27T12:24:33.939Z swipes=5
+05:12:40 [consumer] SUSPECTED impossible_travel card=C-057940 txn=tx4db722251d43 event_time=2033-10-27T12:29:21.173Z speed=12,731 km/h
+05:12:40 [consumer] SUSPECTED impossible_travel card=C-871850 txn=tx12205a0255dd event_time=2033-10-27T12:29:32.623Z speed=16,265 km/h
+05:12:42 [consumer] SUSPECTED card_testing card=C-721200 event_time=2033-10-27T12:31:41.135Z swipes=5
+05:12:45 [consumer] POST /alert alerts=4 status=200 reply={"accepted":4,"duplicates":0,"stream_time":"2033-10-27T12:34:37.466Z"}
+05:12:47 [consumer] messages=79266 swipes=79195 in_person=72579 duplicates=388 suspected_travel=153 suppressed=96 excused=0 held=0 tiny=733 suspected_testing=174 suppressed_testing=139 alerts_written=92
+05:12:48 [consumer] SUSPECTED impossible_travel card=C-217609 txn=txa5de682e87c7 event_time=2033-10-27T12:29:54.244Z speed=5,210 km/h
+05:12:49 [consumer] SUSPECTED impossible_travel card=C-420771 txn=txe526ee58ac65 event_time=2033-10-27T12:39:12.104Z speed=2,449 km/h
+05:12:55 [consumer] SUSPECTED impossible_travel card=C-639601 txn=txe237c78d90f9 event_time=2033-10-27T12:44:37.718Z speed=12,669 km/h
+05:12:55 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2033-10-27T12:45:50.468Z"}
+05:12:57 [consumer] messages=81632 swipes=81561 in_person=74747 duplicates=398 suspected_travel=161 suppressed=101 excused=0 held=0 tiny=786 suspected_testing=177 suppressed_testing=142 alerts_written=95
+05:12:59 [consumer] SUSPECTED card_testing card=C-248865 event_time=2033-10-27T12:49:24.589Z swipes=5
+05:13:00 [consumer] SUSPECTED impossible_travel card=C-832000 txn=txda795ee7e4f6 event_time=2033-10-27T12:49:48.619Z speed=16,450 km/h
+05:13:00 [consumer] SUSPECTED impossible_travel card=C-462887 txn=txb7705101e6cc event_time=2033-10-27T12:50:25.808Z speed=11,260 km/h
+05:13:00 [consumer] SUSPECTED card_testing card=C-008510 event_time=2033-10-27T12:50:16.643Z swipes=5
+05:13:02 [consumer] SUSPECTED impossible_travel card=C-712700 txn=txf3e1ba646a4b event_time=2033-10-27T12:52:11.269Z speed=3,412 km/h
+05:13:06 [consumer] POST /alert alerts=5 status=200 reply={"accepted":5,"duplicates":0,"stream_time":"2033-10-27T12:57:07.718Z"}
+05:13:10 [consumer] messages=84150 swipes=84078 in_person=77034 duplicates=410 suspected_travel=173 suppressed=110 excused=0 held=0 tiny=825 suspected_testing=186 suppressed_testing=149 alerts_written=100
+05:13:14 [consumer] SUSPECTED impossible_travel card=C-196112 txn=tx6aac656c4b5b event_time=2033-10-27T13:01:41.724Z speed=7,196 km/h
+05:13:16 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2033-10-27T13:04:35.772Z"}
+05:13:17 [consumer] SUSPECTED impossible_travel card=C-246868 txn=tx7d2b9184b16d event_time=2033-10-27T13:05:15.908Z speed=4,985 km/h
+05:13:17 [consumer] SUSPECTED impossible_travel card=C-778948 txn=tx08a16ad06ed9 event_time=2033-10-27T13:06:10.221Z speed=1,055 km/h
+05:13:18 [consumer] SUSPECTED impossible_travel card=C-945194 txn=tx7c3a0528d6e4 event_time=2033-10-27T13:07:46.640Z speed=11,034 km/h
+05:13:20 [consumer] messages=86613 swipes=86540 in_person=79290 duplicates=421 suspected_travel=183 suppressed=116 excused=0 held=0 tiny=857 suspected_testing=186 suppressed_testing=149 alerts_written=104
+05:13:24 [consumer] SUSPECTED impossible_travel card=C-307404 txn=txb851312de012 event_time=2033-10-27T13:14:10.830Z speed=14,579 km/h
+05:13:26 [consumer] POST /alert alerts=4 status=200 reply={"accepted":4,"duplicates":0,"stream_time":"2033-10-27T13:17:36.049Z"}
+05:13:26 [consumer] SUSPECTED impossible_travel card=C-342529 txn=tx3d0c0cce68c4 event_time=2033-10-27T13:17:09.662Z speed=9,108 km/h
+05:13:30 [consumer] messages=89159 swipes=89085 in_person=81649 duplicates=437 suspected_travel=192 suppressed=123 excused=0 held=0 tiny=874 suspected_testing=186 suppressed_testing=149 alerts_written=106
+05:13:30 [consumer] SUSPECTED impossible_travel card=C-344086 txn=tx2ffb376057b9 event_time=2033-10-27T13:22:54.741Z speed=8,955 km/h
+05:13:33 [consumer] SUSPECTED impossible_travel card=C-371667 txn=tx26000506c1f2 event_time=2033-10-27T13:25:46.956Z speed=10,306 km/h
+05:13:34 [consumer] SUSPECTED impossible_travel card=C-967507 txn=txbc8e2a420a1a event_time=2033-10-27T13:26:18.737Z speed=3,131 km/h
+05:13:37 [consumer] POST /alert alerts=4 status=200 reply={"accepted":4,"duplicates":0,"stream_time":"2033-10-27T13:30:39.511Z"}
+05:13:37 [consumer] SUSPECTED impossible_travel card=C-885955 txn=tx1db265b7636a event_time=2033-10-27T13:30:42.472Z speed=2,649 km/h
+05:13:38 [consumer] SUSPECTED impossible_travel card=C-393481 txn=tx47cc6dd473df event_time=2033-10-27T13:32:19.687Z speed=9,834 km/h
+05:13:39 [consumer] SUSPECTED impossible_travel card=C-727525 txn=tx98e5109d7f03 event_time=2033-10-27T13:33:16.085Z speed=1,911 km/h
+05:13:40 [consumer] messages=91825 swipes=91750 in_person=84090 duplicates=454 suspected_travel=207 suppressed=132 excused=0 held=0 tiny=889 suspected_testing=186 suppressed_testing=149 alerts_written=112
+05:13:41 [consumer] SUSPECTED impossible_travel card=C-906020 txn=txa0cc0711bcee event_time=2033-10-27T13:26:38.830Z speed=7,316 km/h
+05:13:46 [consumer] SUSPECTED card_testing card=C-449754 event_time=2033-10-27T13:38:23.729Z swipes=5
+05:13:47 [consumer] SUSPECTED impossible_travel card=C-001647 txn=tx5ab21526dfe4 event_time=2033-10-27T13:39:13.814Z speed=3,189 km/h
+05:13:47 [consumer] POST /alert alerts=5 status=200 reply={"accepted":5,"duplicates":0,"stream_time":"2033-10-27T13:39:22.785Z"}
+05:13:47 [consumer] SUSPECTED card_testing card=C-583270 event_time=2033-10-27T13:39:54.845Z swipes=5
+05:13:48 [consumer] SUSPECTED impossible_travel card=C-232476 txn=txfa20f390ef73 event_time=2033-10-27T13:41:11.853Z speed=13,258 km/h
+05:13:52 [consumer] SUSPECTED impossible_travel card=C-338609 txn=tx00903fa496a3 event_time=2033-10-27T13:30:28.532Z speed=4,556 km/h
+05:13:54 [consumer] messages=94374 swipes=94298 in_person=86416 duplicates=464 suspected_travel=216 suppressed=137 excused=0 held=0 tiny=907 suspected_testing=201 suppressed_testing=162 alerts_written=118
+05:13:54 [consumer] SUSPECTED impossible_travel card=C-128638 txn=tx513fc6032230 event_time=2033-10-27T13:48:09.990Z speed=13,234 km/h
+05:13:56 [consumer] SUSPECTED impossible_travel card=C-437172 txn=tx9efffd9b2cbd event_time=2033-10-27T13:51:15.116Z speed=4,791 km/h
+05:13:56 [consumer] SUSPECTED card_testing card=C-964098 event_time=2033-10-27T13:50:49.280Z swipes=5
+05:13:57 [consumer] POST /alert alerts=7 status=200 reply={"accepted":7,"duplicates":0,"stream_time":"2033-10-27T13:52:53.566Z"}
+05:13:59 [consumer] SUSPECTED impossible_travel card=C-381333 txn=tx9cdc3858aac7 event_time=2033-10-27T13:55:18.146Z speed=3,957 km/h
+05:14:04 [consumer] messages=97119 swipes=97043 in_person=88915 duplicates=475 suspected_travel=224 suppressed=142 excused=0 held=0 tiny=921 suspected_testing=205 suppressed_testing=165 alerts_written=122
+05:14:04 [consumer] SUSPECTED card_testing card=C-140005 event_time=2033-10-27T14:01:28.838Z swipes=5
+05:14:06 [consumer] SUSPECTED impossible_travel card=C-978014 txn=tx02a198be2df2 event_time=2033-10-27T14:04:20.662Z speed=4,034 km/h
+05:14:08 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2033-10-27T14:08:04.902Z"}
+05:14:08 [consumer] SUSPECTED impossible_travel card=C-597182 txn=txb9bf45ab0ee8 event_time=2033-10-27T14:08:24.238Z speed=49,955 km/h
+05:14:08 [consumer] SUSPECTED card_testing card=C-378828 event_time=2033-10-27T14:08:36.974Z swipes=5
+05:14:09 [consumer] SUSPECTED impossible_travel card=C-654453 txn=tx673e76d317ad event_time=2033-10-27T14:09:22.304Z speed=20,087 km/h
+05:14:13 [consumer] SUSPECTED impossible_travel card=C-051545 txn=txbe0f33f1db41 event_time=2033-10-27T14:15:06.606Z speed=4,615 km/h
+05:14:14 [consumer] messages=99962 swipes=99884 in_person=91512 duplicates=488 suspected_travel=239 suppressed=153 excused=0 held=0 tiny=936 suspected_testing=217 suppressed_testing=175 alerts_written=128
+05:14:14 [consumer] SUSPECTED impossible_travel card=C-331567 txn=tx6b413a0804eb event_time=2033-10-27T14:17:49.950Z speed=4,370 km/h
+05:14:21 [consumer] POST /alert alerts=5 status=200 reply={"accepted":5,"duplicates":0,"stream_time":"2033-10-27T14:24:04.527Z"}
+05:14:24 [consumer] SUSPECTED impossible_travel card=C-436693 txn=txba1482ff2c08 event_time=2033-10-27T14:28:15.370Z speed=11,158 km/h
+05:14:26 [consumer] SUSPECTED impossible_travel card=C-573911 txn=txb00136440450 event_time=2033-10-27T14:31:10.020Z speed=2,041 km/h
+05:14:27 [consumer] SUSPECTED card_testing card=C-087227 event_time=2033-10-27T14:32:09.151Z swipes=5
+05:14:27 [consumer] messages=102870 swipes=102792 in_person=94157 duplicates=499 suspected_travel=252 suppressed=163 excused=0 held=0 tiny=945 suspected_testing=221 suppressed_testing=178 alerts_written=132
+05:14:31 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2033-10-27T14:39:53.013Z"}
+05:14:32 [consumer] SUSPECTED card_testing card=C-281515 event_time=2033-10-27T14:40:23.048Z swipes=5
+05:14:35 [consumer] SUSPECTED impossible_travel card=C-278257 txn=tx8866087a4b0e event_time=2033-10-27T14:45:51.031Z speed=6,833 km/h
+05:14:36 [consumer] SUSPECTED impossible_travel card=C-420771 txn=tx76a238d4b2a4 event_time=2033-10-27T14:47:27.898Z speed=3,564 km/h
+05:14:36 [consumer] SUSPECTED card_testing card=C-673187 event_time=2033-10-27T14:47:16.016Z swipes=5
+05:14:37 [consumer] SUSPECTED impossible_travel card=C-097705 txn=tx5d969dc0eb1c event_time=2033-10-27T14:48:23.602Z speed=1,965 km/h
+05:14:37 [consumer] messages=105743 swipes=105665 in_person=96790 duplicates=514 suspected_travel=261 suppressed=169 excused=0 held=0 tiny=966 suspected_testing=230 suppressed_testing=185 alerts_written=137
+05:14:37 [consumer] SUSPECTED impossible_travel card=C-057940 txn=tx3aab24ce10c7 event_time=2033-10-27T14:48:40.870Z speed=13,725 km/h
+05:14:37 [consumer] SUSPECTED impossible_travel card=C-047376 txn=tx81125574cf4f event_time=2033-10-27T14:48:55.587Z speed=3,346 km/h
+05:14:40 [consumer] SUSPECTED card_testing card=C-903072 event_time=2033-10-27T14:47:28.648Z swipes=5
+05:14:41 [consumer] POST /alert alerts=8 status=200 reply={"accepted":8,"duplicates":0,"stream_time":"2033-10-27T14:56:13.524Z"}
+05:14:42 [consumer] SUSPECTED impossible_travel card=C-639601 txn=tx9241a898005a event_time=2033-10-27T14:57:47.889Z speed=5,868 km/h
+05:14:42 [consumer] SUSPECTED card_testing card=C-707144 event_time=2033-10-27T14:57:49.108Z swipes=5
+05:14:46 [consumer] SUSPECTED impossible_travel card=C-238932 txn=tx01d2fffad7ae event_time=2033-10-27T15:02:27.438Z speed=8,046 km/h
+05:14:47 [consumer] SUSPECTED impossible_travel card=C-832000 txn=txc7fc359bfd75 event_time=2033-10-27T15:04:35.543Z speed=3,612 km/h
+05:14:47 [consumer] messages=108777 swipes=108697 in_person=99579 duplicates=526 suspected_travel=272 suppressed=175 excused=0 held=0 tiny=982 suspected_testing=245 suppressed_testing=198 alerts_written=144
+05:14:52 [consumer] POST /alert alerts=4 status=200 reply={"accepted":4,"duplicates":0,"stream_time":"2033-10-27T15:14:34.615Z"}
+05:14:52 [consumer] SUSPECTED impossible_travel card=C-064401 txn=txc792eccff46a event_time=2033-10-27T15:15:28.695Z speed=5,190 km/h
+05:14:57 [consumer] SUSPECTED impossible_travel card=C-411053 txn=txdca4ebe1765e event_time=2033-10-27T15:18:14.127Z speed=4,754 km/h
+05:15:00 [consumer] messages=111931 swipes=111851 in_person=102452 duplicates=537 suspected_travel=283 suppressed=184 excused=0 held=0 tiny=990 suspected_testing=245 suppressed_testing=198 alerts_written=146
+05:15:01 [consumer] SUSPECTED card_testing card=C-087193 event_time=2033-10-27T15:25:12.537Z swipes=5
+05:15:02 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2033-10-27T15:27:19.149Z"}
+05:15:02 [consumer] SUSPECTED card_testing card=C-739296 event_time=2033-10-27T15:27:19.290Z swipes=5
+05:15:03 [consumer] SUSPECTED impossible_travel card=C-196112 txn=tx45d3778800b8 event_time=2033-10-27T15:27:52.227Z speed=3,153 km/h
+05:15:05 [consumer] SUSPECTED impossible_travel card=C-826494 txn=txa00ad8f5d74e event_time=2033-10-27T15:31:25.197Z speed=11,727 km/h
+05:15:05 [consumer] SUSPECTED card_testing card=C-438722 event_time=2033-10-27T15:31:14.615Z swipes=5
+05:15:06 [consumer] SUSPECTED impossible_travel card=C-342529 txn=tx38b13dcc67e2 event_time=2033-10-27T15:33:26.012Z speed=5,459 km/h
+05:15:06 [consumer] SUSPECTED impossible_travel card=C-987677 txn=tx00deca276eef event_time=2033-10-27T15:34:35.497Z speed=11,510 km/h
+05:15:07 [consumer] SUSPECTED card_testing card=C-582635 event_time=2033-10-27T15:36:26.517Z swipes=5
+05:15:08 [consumer] SUSPECTED card_testing card=C-233325 event_time=2033-10-27T15:38:36.469Z swipes=5
+05:15:10 [consumer] messages=115119 swipes=115038 in_person=105359 duplicates=558 suspected_travel=292 suppressed=189 excused=0 held=0 tiny=1020 suspected_testing=274 suppressed_testing=222 alerts_written=155
+05:15:12 [consumer] SUSPECTED card_testing card=C-147829 event_time=2033-10-27T15:43:44.977Z swipes=5
+05:15:12 [consumer] POST /alert alerts=9 status=200 reply={"accepted":9,"duplicates":0,"stream_time":"2033-10-27T15:45:21.273Z"}
+05:15:15 [consumer] SUSPECTED card_testing card=C-551669 event_time=2033-10-27T15:49:57.958Z swipes=5
+05:15:17 [consumer] SUSPECTED card_testing card=C-508247 event_time=2033-10-27T15:53:32.089Z swipes=5
+05:15:18 [consumer] SUSPECTED impossible_travel card=C-232476 txn=tx9e5f0f4a5e0e event_time=2033-10-27T15:57:10.215Z speed=1,606 km/h
+05:15:19 [consumer] SUSPECTED impossible_travel card=C-518922 txn=txdc9be0be00be event_time=2033-10-27T15:58:35.134Z speed=11,923 km/h
+05:15:20 [consumer] messages=118392 swipes=118310 in_person=108350 duplicates=570 suspected_travel=306 suppressed=201 excused=0 held=0 tiny=1046 suspected_testing=309 suppressed_testing=254 alerts_written=160
+05:15:22 [consumer] SUSPECTED impossible_travel card=C-264022 txn=txbfa23891ec9e event_time=2033-10-27T16:03:18.973Z speed=8,019 km/h
+05:15:22 [consumer] SUSPECTED impossible_travel card=C-727525 txn=txf3ae3c704234 event_time=2033-10-27T16:03:50.412Z speed=4,236 km/h
+05:15:22 [consumer] POST /alert alerts=5 status=200 reply={"accepted":5,"duplicates":0,"stream_time":"2033-10-27T16:03:57.109Z"}
+05:15:26 [consumer] SUSPECTED impossible_travel card=C-978014 txn=tx15a395f94f0e event_time=2033-10-27T16:09:43.607Z speed=3,903 km/h
+05:15:28 [consumer] SUSPECTED card_testing card=C-302437 event_time=2033-10-27T16:09:12.719Z swipes=5
+05:15:32 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2033-10-27T16:16:22.986Z"}
+05:15:33 [consumer] messages=121579 swipes=121663 in_person=111406 duplicates=579 suspected_travel=315 suppressed=207 excused=0 held=0 tiny=1054 suspected_testing=310 suppressed_testing=254 alerts_written=164
+05:15:37 [consumer] SUSPECTED impossible_travel card=C-331567 txn=tx3de36fbab425 event_time=2033-10-27T16:22:51.506Z speed=9,506 km/h
+05:15:41 [consumer] SUSPECTED card_testing card=C-473592 event_time=2033-10-27T16:30:27.463Z swipes=5
+05:15:42 [consumer] POST /alert alerts=2 status=200 reply={"accepted":2,"duplicates":0,"stream_time":"2033-10-27T16:33:33.970Z"}
+05:15:43 [consumer] messages=124833 swipes=124750 in_person=114225 duplicates=593 suspected_travel=322 suppressed=213 excused=0 held=0 tiny=1069 suspected_testing=316 suppressed_testing=259 alerts_written=166
+05:15:47 [consumer] SUSPECTED card_testing card=C-841283 event_time=2033-10-27T16:40:02.889Z swipes=5
+05:15:48 [consumer] SUSPECTED impossible_travel card=C-330396 txn=tx3937d368b5c5 event_time=2033-10-27T16:42:35.320Z speed=6,171 km/h
+05:15:48 [consumer] SUSPECTED card_testing card=C-617290 event_time=2033-10-27T16:42:20.405Z swipes=5
+05:15:48 [consumer] SUSPECTED card_testing card=C-274829 event_time=2033-10-27T16:42:47.491Z swipes=5
+05:15:51 [consumer] SUSPECTED impossible_travel card=C-573911 txn=tx4c89ef309c96 event_time=2033-10-27T16:47:29.213Z speed=2,474 km/h
+05:15:53 [consumer] POST /alert alerts=5 status=200 reply={"accepted":5,"duplicates":0,"stream_time":"2033-10-27T16:51:38.976Z"}
+05:15:53 [consumer] messages=128309 swipes=128226 in_person=117396 duplicates=603 suspected_travel=331 suppressed=220 excused=0 held=0 tiny=1117 suspected_testing=335 suppressed_testing=275 alerts_written=171
+05:15:54 [consumer] SUSPECTED impossible_travel card=C-338319 txn=tx41c1518f3d87 event_time=2033-10-27T16:52:52.190Z speed=9,951 km/h
+05:15:54 [consumer] SUSPECTED card_testing card=C-049321 event_time=2033-10-27T16:53:02.853Z swipes=5
+05:15:55 [consumer] SUSPECTED impossible_travel card=C-096466 txn=txf24307f9a0fd event_time=2033-10-27T16:55:55.467Z speed=8,642 km/h
+05:15:56 [consumer] SUSPECTED card_testing card=C-355029 event_time=2033-10-27T16:58:16.543Z swipes=5
+05:15:58 [consumer] SUSPECTED impossible_travel card=C-886053 txn=tx7a1b13d45198 event_time=2033-10-27T17:01:54.419Z speed=2,866 km/h
+05:15:58 [consumer] SUSPECTED impossible_travel card=C-037355 txn=tx92077fab042b event_time=2033-10-27T17:02:02.359Z speed=9,402 km/h
+05:16:00 [consumer] SUSPECTED impossible_travel card=C-874346 txn=tx7d9c98b13305 event_time=2033-10-27T17:03:18.478Z speed=8,993 km/h
+05:16:00 [consumer] SUSPECTED impossible_travel card=C-047376 txn=tx632279bafe83 event_time=2033-10-27T16:54:08.968Z speed=4,445 km/h
+05:16:00 [consumer] SUSPECTED impossible_travel card=C-643718 txn=tx8cb07f0165d2 event_time=2033-10-27T17:03:55.987Z speed=2,393 km/h
+05:16:01 [consumer] SUSPECTED impossible_travel card=C-637035 txn=txb4d26e86a57b event_time=2033-10-27T17:05:44.568Z speed=2,558 km/h
+05:16:02 [consumer] SUSPECTED card_testing card=C-751819 event_time=2033-10-27T17:07:57.348Z swipes=5
+05:16:03 [consumer] POST /alert alerts=11 status=200 reply={"accepted":11,"duplicates":0,"stream_time":"2033-10-27T17:09:15.284Z"}
+05:16:03 [consumer] messages=131899 swipes=131816 in_person=120649 duplicates=627 suspected_travel=341 suppressed=222 excused=0 held=0 tiny=1160 suspected_testing=358 suppressed_testing=295 alerts_written=182
+05:16:14 [consumer] SUSPECTED impossible_travel card=C-958415 txn=tx8c18d78f3bef event_time=2033-10-27T17:23:08.941Z speed=6,477 km/h
+05:16:14 [consumer] POST /alert alerts=1 status=200 reply={"accepted":1,"duplicates":0,"stream_time":"2033-10-27T17:23:38.817Z"}
+05:16:16 [consumer] messages=135568 swipes=135485 in_person=124011 duplicates=652 suspected_travel=344 suppressed=224 excused=0 held=0 tiny=1191 suspected_testing=361 suppressed_testing=298 alerts_written=183
+05:16:18 [consumer] SUSPECTED impossible_travel card=C-814910 txn=tx46003398fab2 event_time=2033-10-27T17:30:56.734Z speed=9,474 km/h
+05:16:18 [consumer] SUSPECTED card_testing card=C-610622 event_time=2033-10-27T17:31:41.202Z swipes=5
+05:16:20 [consumer] SUSPECTED impossible_travel card=C-097705 txn=tx69b2b9d3d0d6 event_time=2033-10-27T17:32:52.358Z speed=4,010 km/h
+05:16:21 [consumer] SUSPECTED impossible_travel card=C-468871 txn=tx0dea7decf9d1 event_time=2033-10-27T17:34:32.703Z speed=10,465 km/h
+05:16:21 [consumer] SUSPECTED card_testing card=C-535066 event_time=2033-10-27T17:34:31.788Z swipes=5
+05:16:21 [consumer] SUSPECTED card_testing card=C-994762 event_time=2033-10-27T17:35:19.914Z swipes=5
+05:16:21 [consumer] SUSPECTED impossible_travel card=C-507748 txn=tx84b831d3dc2f event_time=2033-10-27T17:36:11.253Z speed=5,064 km/h
+05:16:22 [consumer] SUSPECTED impossible_travel card=C-119540 txn=tx694998fa10ed event_time=2033-10-27T17:37:07.623Z speed=3,899 km/h
+05:16:23 [consumer] SUSPECTED card_testing card=C-209884 event_time=2033-10-27T17:38:40.999Z swipes=5
+05:16:24 [consumer] POST /alert alerts=9 status=200 reply={"accepted":9,"duplicates":0,"stream_time":"2033-10-27T17:41:06.626Z"}
+05:16:25 [consumer] SUSPECTED card_testing card=C-902941 event_time=2033-10-27T17:43:47.659Z swipes=5
+05:16:26 [consumer] messages=139384 swipes=139300 in_person=127472 duplicates=677 suspected_travel=356 suppressed=231 excused=0 held=0 tiny=1289 suspected_testing=384 suppressed_testing=316 alerts_written=193
+05:16:26 [consumer] SUSPECTED card_testing card=C-352778 event_time=2033-10-27T17:45:08.717Z swipes=5
+05:16:27 [consumer] SUSPECTED impossible_travel card=C-627337 txn=txe4b81f0146cc event_time=2033-10-27T17:40:06.951Z speed=8,073 km/h
+05:16:31 [consumer] SUSPECTED impossible_travel card=C-100828 txn=tx236b3f2c1a4a event_time=2033-10-27T17:53:38.236Z speed=11,810 km/h
+05:16:34 [consumer] POST /alert alerts=4 status=200 reply={"accepted":4,"duplicates":0,"stream_time":"2033-10-27T17:59:02.003Z"}
+05:16:34 [consumer] SUSPECTED impossible_travel card=C-428024 txn=tx8bbce1015742 event_time=2033-10-27T17:56:43.722Z speed=2,406 km/h
+05:16:35 [consumer] SUSPECTED impossible_travel card=C-915310 txn=tx67a6e21a12c8 event_time=2033-10-27T18:01:49.694Z speed=8,160 km/h
+05:16:36 [consumer] messages=143295 swipes=143211 in_person=131008 duplicates=698 suspected_travel=367 suppressed=238 excused=0 held=0 tiny=1330 suspected_testing=401 suppressed_testing=332 alerts_written=198
+05:16:37 [consumer] SUSPECTED card_testing card=C-133096 event_time=2033-10-27T18:04:22.572Z swipes=5
+05:16:44 [consumer] SUSPECTED impossible_travel card=C-154261 txn=tx6b0a7c4d47e0 event_time=2033-10-27T18:09:07.925Z speed=3,068 km/h
+05:16:44 [consumer] POST /alert alerts=4 status=200 reply={"accepted":4,"duplicates":0,"stream_time":"2033-10-27T18:10:41.462Z"}
+05:16:45 [consumer] SUSPECTED impossible_travel card=C-858657 txn=txda56160b8938 event_time=2033-10-27T18:10:54.253Z speed=6,975 km/h
+05:16:46 [consumer] SUSPECTED card_testing card=C-034023 event_time=2033-10-27T18:13:05.381Z swipes=5
+05:16:48 [consumer] SUSPECTED card_testing card=C-955920 event_time=2033-10-27T18:15:58.680Z swipes=5
+05:16:50 [consumer] messages=146983 swipes=146898 in_person=134360 duplicates=717 suspected_travel=374 suppressed=243 excused=0 held=0 tiny=1395 suspected_testing=414 suppressed_testing=342 alerts_written=203
+05:16:50 [consumer] SUSPECTED impossible_travel card=C-889251 txn=txb892967b3469 event_time=2033-10-27T18:19:03.789Z speed=7,728 km/h
+05:16:53 [consumer] SUSPECTED impossible_travel card=C-863027 txn=txfabffa9f7789 event_time=2033-10-27T18:23:32.040Z speed=9,279 km/h
+05:16:54 [consumer] POST /alert alerts=5 status=200 reply={"accepted":5,"duplicates":0,"stream_time":"2033-10-27T18:26:20.684Z"}
+05:16:55 [consumer] SUSPECTED card_testing card=C-394396 event_time=2033-10-27T18:27:13.954Z swipes=5
+05:16:56 [consumer] SUSPECTED impossible_travel card=C-883538 txn=tx8290ef18b8c7 event_time=2033-10-27T18:23:08.725Z speed=3,639 km/h
+05:16:57 [consumer] SUSPECTED impossible_travel card=C-926941 txn=tx8a32b451a212 event_time=2033-10-27T18:29:55.687Z speed=9,489 km/h
+05:16:57 [consumer] SUSPECTED impossible_travel card=C-277140 txn=txa69f3071dc28 event_time=2033-10-27T18:30:34.941Z speed=11,366 km/h
+05:16:58 [consumer] SUSPECTED impossible_travel card=C-916986 txn=tx7ebd6260e08a event_time=2033-10-27T18:31:59.404Z speed=3,793 km/h
+05:16:59 [consumer] SUSPECTED impossible_travel card=C-372608 txn=tx0bf129bac90f event_time=2033-10-27T18:33:12.899Z speed=7,682 km/h
+05:17:00 [consumer] messages=150803 swipes=150717 in_person=137821 duplicates=732 suspected_travel=384 suppressed=246 excused=0 held=0 tiny=1434 suspected_testing=415 suppressed_testing=342 alerts_written=211
+05:17:01 [consumer] SUSPECTED card_testing card=C-642329 event_time=2033-10-27T18:37:06.559Z swipes=5
+05:17:05 [consumer] POST /alert alerts=7 status=200 reply={"accepted":7,"duplicates":0,"stream_time":"2033-10-27T18:45:02.755Z"}
+05:17:05 [consumer] SUSPECTED impossible_travel card=C-987434 txn=txfdd74376b320 event_time=2033-10-27T18:45:19.987Z speed=8,433 km/h
+05:17:06 [consumer] SUSPECTED impossible_travel card=C-157261 txn=tx700ab5708373 event_time=2033-10-27T18:42:42.232Z speed=4,333 km/h
+05:17:06 [consumer] SUSPECTED card_testing card=C-005430 event_time=2033-10-27T18:47:01.791Z swipes=5
+05:17:08 [consumer] SUSPECTED card_testing card=C-994538 event_time=2033-10-27T18:48:18.821Z swipes=5
+05:17:09 [consumer] SUSPECTED card_testing card=C-806884 event_time=2033-10-27T18:52:10.142Z swipes=5
+05:17:10 [consumer] messages=154722 swipes=154855 in_person=141561 duplicates=753 suspected_travel=390 suppressed=250 excused=0 held=0 tiny=1488 suspected_testing=447 suppressed_testing=370 alerts_written=217
+05:17:11 [consumer] SUSPECTED card_testing card=C-102991 event_time=2033-10-27T18:56:00.977Z swipes=5
+05:17:14 [consumer] SUSPECTED impossible_travel card=C-852858 txn=txf7b66d8b12c2 event_time=2033-10-27T19:02:14.427Z speed=5,758 km/h
+05:17:17 [consumer] POST /alert alerts=7 status=200 reply={"accepted":7,"duplicates":0,"stream_time":"2033-10-27T19:04:02.602Z"}
+05:17:19 [consumer] SUSPECTED impossible_travel card=C-212146 txn=txba2ba2bf10af event_time=2033-10-27T19:06:31.326Z speed=9,033 km/h
+05:17:22 [consumer] messages=159173 swipes=159087 in_person=145412 duplicates=775 suspected_travel=395 suppressed=253 excused=0 held=0 tiny=1519 suspected_testing=461 suppressed_testing=383 alerts_written=220
+05:17:26 [consumer] SUSPECTED impossible_travel card=C-887944 txn=tx6c6c4c603f60 event_time=2033-10-27T19:17:31.825Z speed=1,959 km/h
+05:17:26 [consumer] SUSPECTED card_testing card=C-551434 event_time=2033-10-27T19:21:47.988Z swipes=5
+05:17:27 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2033-10-27T19:24:55.136Z"}
+05:17:28 [consumer] SUSPECTED impossible_travel card=C-891122 txn=tx2560496a65be event_time=2033-10-27T19:22:24.091Z speed=3,837 km/h
+05:17:31 [consumer] SUSPECTED impossible_travel card=C-003129 txn=txdee47406143d event_time=2033-10-27T19:24:52.495Z speed=11,787 km/h
+05:17:32 [consumer] messages=163331 swipes=163244 in_person=149232 duplicates=802 suspected_travel=402 suppressed=257 excused=0 held=0 tiny=1529 suspected_testing=467 suppressed_testing=388 alerts_written=224
+05:17:38 [consumer] POST /alert alerts=2 status=200 reply={"accepted":2,"duplicates":0,"stream_time":"2033-10-27T19:46:20.356Z"}
+05:17:39 [consumer] SUSPECTED impossible_travel card=C-975528 txn=txc8dc9f008ab3 event_time=2033-10-27T19:48:40.212Z speed=9,286 km/h
+05:17:42 [consumer] messages=167849 swipes=167762 in_person=153368 duplicates=824 suspected_travel=404 suppressed=258 excused=0 held=0 tiny=1536 suspected_testing=467 suppressed_testing=388 alerts_written=225
+05:17:46 [consumer] SUSPECTED card_testing card=C-685189 event_time=2033-10-27T20:03:30.890Z swipes=5
+05:17:48 [consumer] SUSPECTED impossible_travel card=C-586802 txn=txe8093c0ee806 event_time=2033-10-27T20:06:59.149Z speed=2,009 km/h
+05:17:48 [consumer] POST /alert alerts=3 status=200 reply={"accepted":3,"duplicates":0,"stream_time":"2033-10-27T20:07:59.043Z"}
+05:17:55 [consumer] messages=172266 swipes=172179 in_person=157431 duplicates=848 suspected_travel=409 suppressed=262 excused=0 held=0 tiny=1544 suspected_testing=473 suppressed_testing=393 alerts_written=227
+05:17:55 [consumer] SUSPECTED impossible_travel card=C-598310 txn=tx3ec2fa79b984 event_time=2033-10-27T20:16:01.997Z speed=7,931 km/h
+05:17:57 [consumer] SUSPECTED impossible_travel card=C-043035 txn=txa88abf7480f9 event_time=2033-10-27T20:18:37.224Z speed=5,504 km/h
+05:17:58 [consumer] POST /alert alerts=2 status=200 reply={"accepted":2,"duplicates":0,"stream_time":"2033-10-27T20:23:08.581Z"}
+05:18:02 [consumer] SUSPECTED card_testing card=C-823051 event_time=2033-10-27T20:30:10.916Z swipes=5
+05:18:02 [consumer] SUSPECTED impossible_travel card=C-615371 txn=tx2a7da0a4c035 event_time=2033-10-27T20:32:58.650Z speed=1,977 km/h
+05:18:04 [consumer] SUSPECTED impossible_travel card=C-897955 txn=tx7c5f055bbddf event_time=2033-10-27T20:36:19.045Z speed=8,553 km/h
+05:18:05 [consumer] messages=176775 swipes=176688 in_person=161515 duplicates=871 suspected_travel=416 suppressed=265 excused=0 held=0 tiny=1560 suspected_testing=476 suppressed_testing=395 alerts_written=232
+05:18:07 [consumer] SUSPECTED card_testing card=C-598372 event_time=2033-10-27T20:39:10.326Z swipes=5
+05:18:08 [consumer] POST /alert alerts=4 status=200 reply={"accepted":4,"duplicates":0,"stream_time":"2033-10-27T20:48:27.108Z"}
+05:18:10 [consumer] SUSPECTED card_testing card=C-255418 event_time=2033-10-27T20:51:54.990Z swipes=5
+05:18:11 [consumer] SUSPECTED card_testing card=C-070614 event_time=2033-10-27T20:54:28.090Z swipes=5
+05:18:13 [consumer] SUSPECTED impossible_travel card=C-836294 txn=txa8c976e5fc63 event_time=2033-10-27T20:59:42.570Z speed=1,843 km/h
+05:18:14 [consumer] SUSPECTED card_testing card=C-624781 event_time=2033-10-27T21:03:12.950Z swipes=5
+05:18:15 [consumer] SUSPECTED impossible_travel card=C-276953 txn=tx28559f4d90ef event_time=2033-10-27T21:03:20.591Z speed=1,649 km/h
+05:18:15 [consumer] SUSPECTED impossible_travel card=C-040415 txn=tx5422c406e2ce event_time=2033-10-27T21:05:27.726Z speed=3,674 km/h
+05:18:15 [consumer] messages=181618 swipes=181530 in_person=165942 duplicates=893 suspected_travel=423 suppressed=269 excused=0 held=0 tiny=1584 suspected_testing=496 suppressed_testing=411 alerts_written=239
+05:18:16 [consumer] SUSPECTED impossible_travel card=C-842991 txn=tx35e914271628 event_time=2033-10-27T21:09:04.321Z speed=3,377 km/h
+05:18:17 [consumer] SUSPECTED impossible_travel card=C-927867 txn=tx05831246596d event_time=2033-10-27T21:12:03.674Z speed=5,433 km/h
+05:18:17 [consumer] SUSPECTED card_testing card=C-470490 event_time=2033-10-27T21:13:06.240Z swipes=5
+05:18:18 [consumer] POST /alert alerts=9 status=200 reply={"accepted":9,"duplicates":0,"stream_time":"2033-10-27T21:18:06.438Z"}
+05:18:20 [consumer] SUSPECTED card_testing card=C-468536 event_time=2033-10-27T21:21:00.592Z swipes=5
+05:18:21 [consumer] SUSPECTED impossible_travel card=C-547308 txn=tx8021a919370d event_time=2033-10-27T21:25:30.931Z speed=10,238 km/h
+05:18:21 [consumer] SUSPECTED card_testing card=C-300106 event_time=2033-10-27T21:26:00.073Z swipes=5
+05:18:22 [consumer] SUSPECTED impossible_travel card=C-266671 txn=tx4c99740a531d event_time=2033-10-27T21:28:29.331Z speed=6,381 km/h
+05:18:23 [consumer] SUSPECTED impossible_travel card=C-642165 txn=txb955ca2099bf event_time=2033-10-27T21:31:17.346Z speed=10,360 km/h
+05:18:23 [consumer] SUSPECTED impossible_travel card=C-845885 txn=tx36b790f58c83 event_time=2033-10-27T21:31:23.383Z speed=10,697 km/h
+05:18:23 [consumer] SUSPECTED impossible_travel card=C-041675 txn=txa136ac08d918 event_time=2033-10-27T21:32:31.247Z speed=3,828 km/h
+05:18:28 [consumer] messages=186393 swipes=186303 in_person=170340 duplicates=916 suspected_travel=432 suppressed=271 excused=0 held=0 tiny=1607 suspected_testing=519 suppressed_testing=431 alerts_written=249
+05:18:28 [consumer] SUSPECTED impossible_travel card=C-596797 txn=txdaba84c7c7d8 event_time=2033-10-27T21:39:37.191Z speed=4,016 km/h
+05:18:29 [consumer] SUSPECTED impossible_travel card=C-596895 txn=txb0f126076151 event_time=2033-10-27T21:41:38.536Z speed=8,101 km/h
+05:18:29 [consumer] POST /alert alerts=8 status=200 reply={"accepted":8,"duplicates":0,"stream_time":"2033-10-27T21:42:58.169Z"}
+05:18:30 [consumer] SUSPECTED card_testing card=C-874014 event_time=2033-10-27T21:47:08.192Z swipes=5
+05:18:34 [consumer] SUSPECTED impossible_travel card=C-194607 txn=tx4c67fd20098d event_time=2033-10-27T21:56:58.784Z speed=8,085 km/h
+05:18:34 [consumer] SUSPECTED card_testing card=C-482275 event_time=2033-10-27T21:45:52.061Z swipes=5
+05:18:34 [consumer] SUSPECTED card_testing card=C-771319 event_time=2033-10-27T21:56:44.845Z swipes=5
+05:18:34 [consumer] SUSPECTED impossible_travel card=C-844575 txn=txfb56f5339a22 event_time=2033-10-27T21:58:16.289Z speed=9,545 km/h
+05:18:34 [consumer] SUSPECTED card_testing card=C-724462 event_time=2033-10-27T21:58:37.690Z swipes=5
+05:18:35 [consumer] SUSPECTED card_testing card=C-790025 event_time=2033-10-27T22:01:16.208Z swipes=5
+05:18:36 [consumer] SUSPECTED card_testing card=C-247891 event_time=2033-10-27T22:05:57.532Z swipes=5
+05:18:38 [consumer] messages=191499 swipes=191408 in_person=175041 duplicates=937 suspected_travel=443 suppressed=278 excused=0 held=0 tiny=1647 suspected_testing=548 suppressed_testing=454 alerts_written=259
+05:18:39 [consumer] SUSPECTED impossible_travel card=C-719865 txn=txa67a6606eee9 event_time=2033-10-27T22:19:54.679Z speed=8,068 km/h
+05:18:39 [consumer] POST /alert alerts=10 status=200 reply={"accepted":10,"duplicates":0,"stream_time":"2033-10-27T22:21:32.943Z"}
+05:18:41 [consumer] SUSPECTED card_testing card=C-949162 event_time=2033-10-27T22:29:22.747Z swipes=5
+05:18:44 [consumer] SUSPECTED card_testing card=C-326661 event_time=2033-10-27T22:43:04.613Z swipes=5
+05:18:48 [consumer] messages=196458 swipes=196367 in_person=179606 duplicates=964 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1671 suspected_testing=579 suppressed_testing=483 alerts_written=262
+05:18:48 [consumer] SUSPECTED card_testing card=C-551342 event_time=2033-10-27T23:04:58.255Z swipes=5
+05:18:49 [consumer] SUSPECTED card_testing card=C-583648 event_time=2033-10-27T23:07:03.560Z swipes=5
+05:18:49 [consumer] SUSPECTED card_testing card=C-952793 event_time=2033-10-27T23:11:09.521Z swipes=5
+05:18:49 [consumer] POST /alert alerts=4 status=200 reply={"accepted":4,"duplicates":0,"stream_time":"2033-10-27T23:11:56.599Z"}
+05:18:51 [consumer] SUSPECTED card_testing card=C-575512 event_time=2033-10-27T23:17:39.293Z swipes=5
+05:18:53 [consumer] SUSPECTED card_testing card=C-222303 event_time=2033-10-27T23:33:20.835Z swipes=5
+05:18:53 [consumer] SUSPECTED card_testing card=C-920251 event_time=2033-10-27T23:35:14.178Z swipes=5
+05:18:54 [consumer] SUSPECTED card_testing card=C-019189 event_time=2033-10-27T23:39:40.537Z swipes=5
+05:18:54 [consumer] SUSPECTED card_testing card=C-481495 event_time=2033-10-27T23:41:50.830Z swipes=5
+05:18:54 [consumer] SUSPECTED card_testing card=C-038845 event_time=2033-10-27T23:42:10.269Z swipes=5
+05:18:55 [consumer] SUSPECTED card_testing card=C-393321 event_time=2033-10-27T23:45:00.488Z swipes=5
+05:18:55 [consumer] SUSPECTED card_testing card=C-062001 event_time=2033-10-27T23:48:25.862Z swipes=5
+05:18:57 [consumer] EOS total_events=201076 events_received=201076
+05:18:57 [consumer] EOS: detection finished, alerts_written=273, marker sent to fraud-alerts
+05:18:57 [consumer] EOS marker for round 20261208T050000Z: sending 9 remaining alerts
+05:18:58 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:18:59 [consumer] POST /alert alerts=9 status=200 reply={"accepted":9,"duplicates":0,"stream_time":"2033-10-28T00:00:00.000Z"}
+05:18:59 [consumer] alerts done: read=273 posted=273 accepted=273 duplicates=0 dropped=0 buffered=0
+05:18:59 [consumer] POST /submit round_id=20261208T050000Z events_received=201076 (EOS total_events=201076)
+05:18:59 [consumer] POST /submit status=200 reply={"status":"received","round_id":"20261208T050000Z","student_id":"mhx7tz","secs_after_eos":3.3,"on_time":true,"events_received":201076,"total_events":201076,"alerts_received":273,"score":{"score":0.446,"patterns":{"impossible_travel":{"alerts":166,"false_positives":59,"cases_found":107,"cases_found_late":0,"precision":0.645,"recall":1.0,"f1":0.784,"cases":107},"card_testing":{"alerts":107,"false_positives":0,"cases_found":107,"cases_found_late":0,"precision":1.0,"recall":1.0,"f1":1.0,"cases":107},"test_then_cashout":{"alerts":0,"false_positives":0,"cases_found":0,"cases_found_late":0,"precision":null,"recall":0.0,"f1":0.0,"cases":107},"merchant_burst":{"alerts":0,"false_positives":0,"cases_found":0,"cases_found_late":0,"precision":null,"recall":0.0,"f1":0.0,"cases":107}}}}
+05:18:59 [consumer] submit reply saved to logs/submit-20261208T050000Z-20261208-051859.json
+05:19:12 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:19:22 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:19:32 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:19:45 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:19:55 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:20:05 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:20:18 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:20:28 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:20:38 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:20:51 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:21:01 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:21:11 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:21:21 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:21:35 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:21:45 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:21:55 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:22:08 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:22:18 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:22:28 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:22:40 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:22:50 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:23:00 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:23:13 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:23:23 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:23:33 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:23:46 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:23:56 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:24:06 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:24:16 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:24:29 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:24:39 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:24:49 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:25:01 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:25:11 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:25:21 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:25:34 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:25:44 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:25:54 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:26:07 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:26:17 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:26:27 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:26:37 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:26:50 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:27:00 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:27:10 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:27:23 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:27:33 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:27:43 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:27:56 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:28:06 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:28:16 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:28:29 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:28:39 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:28:49 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:28:59 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:29:12 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:29:22 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:29:32 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:29:44 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:29:54 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:30:04 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:30:17 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:30:27 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:30:37 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:30:50 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:31:00 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:31:10 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:31:22 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:31:32 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:31:42 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:31:52 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:32:05 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:32:15 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:32:25 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:32:38 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:32:48 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:32:58 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:33:10 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:33:20 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:33:30 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:33:43 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:33:53 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:34:03 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:34:13 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:34:25 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:34:35 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:34:45 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:34:58 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:35:08 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:35:18 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:35:30 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:35:40 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:35:50 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:36:03 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:36:13 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:36:23 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:36:36 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:36:46 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:36:56 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:37:06 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:37:18 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:37:28 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:37:38 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:37:51 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:38:01 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:38:11 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:38:24 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:38:34 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:38:44 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:38:56 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:39:06 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:39:16 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:39:26 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:39:40 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:39:50 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:40:00 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:40:13 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:40:23 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:40:33 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:40:46 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:40:56 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:41:06 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:41:19 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:41:29 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:41:39 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:41:52 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:42:02 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:42:12 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:42:22 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:42:35 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:42:45 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:42:55 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:43:09 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:43:19 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:43:29 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:43:42 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:43:52 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:44:02 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:44:15 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:44:25 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:44:35 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:44:45 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:44:58 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:45:08 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:45:18 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:45:31 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:45:41 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:45:51 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:46:04 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:46:14 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:46:24 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:46:37 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:46:47 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:46:57 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:47:09 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:47:19 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:47:29 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:47:39 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:47:52 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:48:02 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:48:12 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:48:25 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:48:35 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:48:45 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:48:58 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:49:08 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:49:18 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:49:31 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:49:41 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:49:51 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:50:01 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:50:14 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:50:24 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:50:34 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:50:47 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:50:57 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:51:07 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273
+05:51:20 [consumer] messages=201078 swipes=200986 in_person=183842 duplicates=986 suspected_travel=450 suppressed=284 excused=0 held=0 tiny=1761 suspected_testing=696 suppressed_testing=589 alerts_written=273

@@ -1,0 +1,22 @@
+05:58:00 [producer] connected
+05:58:00 [producer] HELLO {"type":"HELLO","endpoint":"practice","student_id":"mhx7tz","server_time":"2026-12-08T05:58:01Z","status":"waiting","round_id":"20261208T060000Z","round_start":"2026-12-08T06:00:00Z","starts_in_secs":118}
+05:58:10 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+05:58:23 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+05:58:33 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+05:58:43 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+05:58:56 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+05:59:01 [producer] connection lost (WebSocketConnectionClosedException: Connection to remote host was lost.), reconnecting
+05:59:01 [producer] connected
+05:59:01 [producer] HELLO {"type":"HELLO","endpoint":"practice","student_id":"mhx7tz","server_time":"2026-12-08T05:59:02Z","status":"waiting","round_id":"20261208T060000Z","round_start":"2026-12-08T06:00:00Z","starts_in_secs":57}
+05:59:06 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+05:59:16 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+05:59:26 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+05:59:40 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+05:59:50 [producer] received=0 produced=0 delivered=0 failed=0 queued=0
+05:59:58 [producer] BOS: round started
+06:00:00 [producer] received=78 produced=79 delivered=78 failed=0 queued=0
+06:00:12 [producer] received=528 produced=529 delivered=528 failed=0 queued=0
+06:00:22 [producer] received=990 produced=991 delivered=990 failed=0 queued=0
+06:00:32 [producer] received=1462 produced=1463 delivered=1462 failed=0 queued=0
+06:00:45 [producer] received=1926 produced=1927 delivered=1926 failed=0 queued=0
+06:00:55 [producer] received=2375 produced=2376 delivered=2375 failed=0 queued=0
