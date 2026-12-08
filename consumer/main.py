@@ -24,6 +24,9 @@ Redis keys:
   tiny:{card_id}     sorted set of this card's swipes under $2.00 (any channel), score = event_time
                      (ms), member = txn_id (pattern 2, card testing)
   ct_alerts:{card_id}  sorted set of this card's card-testing alert times (ms); suppresses repeats
+  big:{card_id}      sorted set of this card's cash-out candidates (>= $500 electronics/gift_card),
+                     score = event_time (ms), member = txn_id (pattern 3, test then cash-out)
+  co_alerted:{txn_id}  set once a cash-out has been alerted, so rechecks never alert twice
 """
 
 import json
@@ -61,12 +64,16 @@ BATCH_WAIT = 0.5                  # max real seconds to fill a batch
 TINY_AMOUNT = 2.00                # pattern 2: a "tiny" swipe is under this many dollars
 CT_MIN_SWIPES = 5                 # pattern 2: this many tiny swipes ...
 CT_WINDOW_MS = 10 * 60 * 1000     # ... within this span of simulated time is card testing
+CASHOUT_MIN = 500.00              # pattern 3: a cash-out is at least this many dollars ...
+CASHOUT_CATEGORIES = {"electronics", "gift_card"}  # ... in one of these categories
+CO_WINDOW_MS = 15 * 60 * 1000     # pattern 3: probes come at most this long before the cash-out
+CO_MAX_PROBES = 2                 # pattern 3: 1 or 2 tiny swipes; 5+ is card testing (pattern 2)
 REPORT_EVERY = 10                 # real seconds between metrics log lines
 
 # Running totals, written by the main thread and read by the reporter thread
 stats = {"messages": 0, "swipes": 0, "in_person": 0, "duplicates": 0,
          "suspected": 0, "suppressed": 0, "excused": 0, "alerts_written": 0,
-         "tiny": 0, "ct_suspected": 0, "ct_suppressed": 0}
+         "tiny": 0, "ct_suspected": 0, "ct_suppressed": 0, "big": 0, "co_suspected": 0}
 round_state = {"round_id": None}  # set from BOS; every alert carries it
 held_suspects = []                # suspects waiting (<= HOLD_SECS) for a note to finish parsing
 
@@ -95,6 +102,7 @@ def reporter():
             f"suppressed={stats['suppressed']} excused={stats['excused']} held={len(held_suspects)} "
             f"tiny={stats['tiny']} suspected_testing={stats['ct_suspected']} "
             f"suppressed_testing={stats['ct_suppressed']} "
+            f"cashouts={stats['big']} suspected_cashout={stats['co_suspected']} "
             f"alerts_written={stats['alerts_written']}")
 
 
@@ -398,12 +406,92 @@ def detect_card_testing(r, producer, tiny):
     report_bursts(r, producer, bursts)
 
 
+# ---------- Pattern 3: test then cash-out ----------
+# Reuses the tiny:{card_id} history from pattern 2.
+# A cash-out is checked when it arrives AND again when a late tiny swipe arrives before it, so
+# the order the two arrive in does not matter.
+
+def is_cashout(swipe):
+    """A large purchase of something easy to resell."""
+    return swipe["amount"] >= CASHOUT_MIN and swipe.get("category") in CASHOUT_CATEGORIES
+
+
+def find_cashout_candidates(r, big, tiny):
+    """
+    Store this batch's cash-outs (pipeline 8), then list every cash-out that might now match:
+    the new ones, plus any stored cash-out in the CO_WINDOW_MS after a new tiny swipe
+    (that tiny swipe may be a late probe). Returns {txn_id: (card_id, event_time_ms)}.
+    """
+    pipe = r.pipeline(transaction=False)
+    for s in big:
+        key = f"big:{s['card_id']}"
+        pipe.zadd(key, {s["txn_id"]: s["ms"]})
+        pipe.expire(key, KEY_TTL)
+    for s in tiny:
+        pipe.zrangebyscore(f"big:{s['card_id']}", s["ms"], s["ms"] + CO_WINDOW_MS, withscores=True)
+    lookups = pipe.execute()[2 * len(big):]
+
+    candidates = {s["txn_id"]: (s["card_id"], s["ms"]) for s in big}
+    for s, found in zip(tiny, lookups):
+        for txn_id, score in found:
+            candidates[txn_id] = (s["card_id"], int(score))
+    return candidates
+
+
+def find_matches(r, candidates):
+    """
+    For each candidate cash-out, fetch the card's tiny swipes in the CO_WINDOW_MS before it
+    (pipeline 9). It matches if there are 1 or 2 of them.
+    Returns a list of (txn_id, card_id, ms, probe_txn_ids).
+    """
+    items = list(candidates.items())
+    pipe = r.pipeline(transaction=False)
+    for txn_id, (card_id, ms) in items:
+        # "(" makes the upper end exclusive: the probes must come before the cash-out
+        pipe.zrangebyscore(f"tiny:{card_id}", ms - CO_WINDOW_MS, f"({ms}")
+    probes = pipe.execute()
+    return [(txn_id, card_id, ms, found)
+            for (txn_id, (card_id, ms)), found in zip(items, probes)
+            if 1 <= len(found) <= CO_MAX_PROBES]
+
+
+def report_cashouts(r, producer, matches):
+    """Alert on each matching cash-out once. SET NX tells us if we already alerted on it (pipeline 10)."""
+    if not matches:
+        return
+    pipe = r.pipeline(transaction=False)
+    for txn_id, _, _, _ in matches:
+        pipe.set(f"co_alerted:{txn_id}", 1, nx=True, ex=KEY_TTL)
+    is_new = pipe.execute()
+
+    for (txn_id, card_id, ms, probes), new in zip(matches, is_new):
+        if not new:
+            continue  # alerted on an earlier check
+        stats["co_suspected"] += 1
+        event_time = to_iso(ms)
+        log(f"SUSPECTED test_then_cashout card={card_id} txn={txn_id} "
+            f"event_time={event_time} probes={len(probes)}")
+        alert = {"round_id": round_state["round_id"], "pattern": "test_then_cashout",
+                 "card_id": card_id, "txn_ids": probes + [txn_id], "event_time": event_time}
+        write_alert(producer, alert, key=card_id)
+        stats["alerts_written"] += 1
+    producer.flush()
+
+
+def detect_cashouts(r, producer, big, tiny):
+    """Pattern 3 for one batch. Call after the tiny swipes have been stored (pattern 2 does that)."""
+    candidates = find_cashout_candidates(r, big, tiny)
+    if candidates:
+        report_cashouts(r, producer, find_matches(r, candidates))
+
+
 def finish_round(r, producer, eos):
     """
     All swipes are processed: emit any final alerts, then write an EOS marker to fraud-alerts.
     The marker lands after every alert (one partition), so the sender knows detection is done.
-    Pattern 2 keeps no pending state: every tiny swipe is checked the moment it arrives, and all
-    late swipes arrive before EOS, so nothing is left to flush for it.
+    Patterns 2 and 3 keep no pending state: every tiny swipe and every cash-out is checked the
+    moment it arrives (pattern 3 also rechecks when a late probe arrives), and all late swipes
+    arrive before EOS, so nothing is left to flush for them.
     Pattern 1's only pending state is suspects held for a note still being parsed: wait for them
     (at most HOLD_SECS) and decide them first. Later patterns flush their pending checks here too.
     """
@@ -418,7 +506,7 @@ def finish_round(r, producer, eos):
 
 
 def process_batch(r, producer, messages):
-    """Run one batch of decoded messages through the impossible-travel and card-testing detectors."""
+    """Run one batch of decoded messages through the three detectors (patterns 1, 2 and 3)."""
     swipes, eos = [], None
     for m in messages:
         mtype = m.get("type")
@@ -438,15 +526,19 @@ def process_batch(r, producer, messages):
         swipes = drop_duplicates(r, swipes)
     in_person = [s for s in swipes if s.get("channel") == "in_person"]  # pattern 1
     tiny = [s for s in swipes if s["amount"] < TINY_AMOUNT]            # pattern 2: online or in person
+    big = [s for s in swipes if is_cashout(s)]                         # pattern 3
     stats["in_person"] += len(in_person)
     stats["tiny"] += len(tiny)
+    stats["big"] += len(big)
 
     if in_person:
         decide(r, producer, find_suspects(r, store_and_find_pairs(r, in_person)))
     elif held_suspects:
         decide(r, producer, [])  # no new swipes, but held suspects may be ready
     if tiny:
-        detect_card_testing(r, producer, tiny)
+        detect_card_testing(r, producer, tiny)  # stores the tiny swipes pattern 3 also needs
+    if big or tiny:
+        detect_cashouts(r, producer, big, tiny)
 
     # EOS is handled last, after every swipe in this batch has been checked
     if eos:
