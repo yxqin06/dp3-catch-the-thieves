@@ -31,7 +31,9 @@ TOPIC_NAME = "swipes"
 NUM_PARTITIONS = 1                       # one partition is enough if a single consumer keeps up
 TOPIC_RETENTION_MS = 1 * 60 * 60 * 1000  # 1 hour: longer than a round, short enough to stay small
 WAIT_TIMEOUT = 120    # seconds of silence allowed before BOS (rounds can be up to 20 minutes away)
-ROUND_TIMEOUT = 20    # seconds of silence allowed during a round (the stream sends 40+ msgs/sec)
+ROUND_TIMEOUT = 5     # seconds of silence allowed during a round (the stream sends 40+ msgs/sec).
+                      # Kept short: a dead connection is only noticed after this long, and the
+                      # stream cannot replay, so everything sent in the meantime is lost.
 REPORT_EVERY = 10     # seconds between metrics log lines
 
 inbox = queue.Queue()  # unbounded on purpose: never drop a message
@@ -150,10 +152,14 @@ def read_stream():
                 if not raw:
                     # recv() returns "" when the server closes the connection
                     raise websocket.WebSocketConnectionClosedException("closed by server")
-                msg_type = json.loads(raw)["type"]
+                msg = json.loads(raw)
+                msg_type = msg["type"]
 
                 if msg_type == "HELLO":
                     log(f"HELLO {raw}")  # not data: don't write it to Kafka
+                    # "streaming" = we rejoined a round in progress; anything else ("waiting",
+                    # "preparing") means no round is running, so allow the long silence again.
+                    in_round = msg.get("status") == "streaming"
                     continue
 
                 inbox.put(raw)
@@ -161,6 +167,9 @@ def read_stream():
                     stats["received"] += 1
                 elif msg_type == "BOS":
                     in_round = True
+                    # events_received must count this round only. If a previous round's EOS was
+                    # missed, this producer is still running and the old count would carry over.
+                    stats["received"] = 0
                     log("BOS: round started")
                 elif msg_type == "EOS":
                     log(f"EOS {raw}")
