@@ -1,0 +1,105 @@
+networks:
+  dp3_network:
+    name: dp3_network
+    driver: bridge
+volumes:
+  redpanda: null
+services:
+  redpanda:
+    command:
+      - redpanda
+      - start
+      - --kafka-addr internal://0.0.0.0:9092,external://0.0.0.0:19092
+      - --advertise-kafka-addr internal://redpanda:9092,external://127.0.0.1:19092
+      - --pandaproxy-addr internal://0.0.0.0:8082,external://0.0.0.0:18082
+      - --advertise-pandaproxy-addr internal://redpanda:8082,external://localhost:18082
+      - --schema-registry-addr internal://0.0.0.0:8081,external://0.0.0.0:18081
+      - --rpc-addr redpanda:33145
+      - --advertise-rpc-addr redpanda:33145
+      - --mode dev-container
+      - --smp 1
+      - --memory 1G
+      - --default-log-level=info
+    image: docker.redpanda.com/redpandadata/redpanda:v26.2.5
+    container_name: redpanda
+    volumes:
+      - redpanda:/var/lib/redpanda/data
+    networks:
+      - dp3_network
+    ports:
+      - 18081:18081
+      - 18082:18082
+      - 19092:19092
+      - 19644:9644
+    healthcheck:
+      test: ["CMD-SHELL", "rpk cluster health | grep -E 'Healthy:.+true' || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  console:
+    container_name: redpanda-console
+    image: docker.redpanda.com/redpandadata/console:v3.13.0
+    networks:
+      - dp3_network
+    entrypoint: /bin/sh
+    command: -c 'echo "$$CONSOLE_CONFIG_FILE" > /tmp/config.yml; /app/console'
+    environment:
+      CONFIG_FILEPATH: /tmp/config.yml
+      CONSOLE_CONFIG_FILE: |
+        kafka:
+          brokers: ["redpanda:9092"]
+        schemaRegistry:
+          enabled: true
+          urls: ["http://redpanda:8081"]
+        redpanda:
+          adminApi:
+            enabled: true
+            urls: ["http://redpanda:9644"]
+    ports:
+      - 8080:8080
+    depends_on:
+      - redpanda
+  redis:
+    image: redis:8.10.2
+    container_name: redis
+    command: ["redis-server", "--maxmemory", "512mb", "--maxmemory-policy", "volatile-ttl"]
+    ports:
+      - 6379:6379
+    networks:
+      - dp3_network
+  producer:
+    build: ./producer
+    pull_policy: build   # rebuild on every `docker compose up` so code changes are picked up
+    container_name: producer
+    environment:
+      KAFKA_BROKER: redpanda:9092
+      WS_HOST: ws://8zbjmo41-data.pods.uvarc.io
+      WS_ENDPOINT: practice   # change to "production" for your one graded run
+      WS_TOKEN: ${WS_TOKEN:?Set WS_TOKEN in your shell first (see README)}
+    volumes:
+      - ./logs:/app/logs   # log files survive `docker compose down`
+    networks:
+      - dp3_network
+    depends_on:
+      redpanda:
+        condition: service_healthy
+  consumer:
+    build: ./consumer
+    pull_policy: build   # rebuild on every `docker compose up` so code changes are picked up
+    container_name: consumer
+    environment:
+      KAFKA_BROKER: redpanda:9092
+      REDIS_HOST: redis
+      REDIS_PORT: "6379"
+      GRADER_URL: http://8zbjmo41-data.pods.uvarc.io
+      WS_TOKEN: ${WS_TOKEN:?Set WS_TOKEN in your shell first (see README)}
+      NVIDIA_API_KEY: ${NVIDIA_API_KEY:-}   # optional: only needed if you use the LLM for pattern 1
+    volumes:
+      - ./logs:/app/logs   # log files survive `docker compose down`
+    networks:
+      - dp3_network
+    depends_on:
+      redpanda:
+        condition: service_healthy
+      redis:
+        condition: service_started
