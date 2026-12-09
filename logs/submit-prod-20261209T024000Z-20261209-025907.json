@@ -1,0 +1,16 @@
+{
+  "request": {
+    "round_id": "prod-20261209T024000Z",
+    "events_received": 201069
+  },
+  "submitted_at": "2026-12-09T02:59:07.886645+00:00",
+  "status_code": 200,
+  "reply": {
+    "status": "received",
+    "round_id": "prod-20261209T024000Z",
+    "student_id": "mhx7tz",
+    "secs_after_eos": 7.9,
+    "on_time": true,
+    "alerts_received": 314
+  }
+}
