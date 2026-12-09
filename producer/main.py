@@ -139,9 +139,34 @@ def reporter():
 
 # ---------- WebSocket reader ----------
 
+def close_quietly(ws):
+    """
+    Close a socket we are done with. timeout=0 closes at once instead of waiting for a dead server.
+    Without this the old connection can stay open next to the new one, and in the logs the rounds
+    where BOS was missed all followed a timeout (a half-dead old connection).
+    """
+    try:
+        if ws is not None:
+            ws.close(timeout=0)
+    except Exception:
+        pass  # already dead, nothing to clean up
+
+
+def make_bos_from_hello(hello):
+    """
+    Build a stand-in BOS from a HELLO, for when we rejoin a round whose real BOS we missed.
+    The consumer only needs round_id from it (alerts must carry it). BOS is sent once per round
+    and is never replayed, but the HELLO we get on rejoining names the round.
+    """
+    return json.dumps({"type": "BOS", "round_id": hello["round_id"], "venue_events": [],
+                       "synthetic": True})
+
+
 def read_stream():
     """Put every message from BOS through EOS on the queue, reconnecting immediately on a drop."""
     in_round = False
+    bos_round = None  # round_id of the last BOS we put on the queue (real or stand-in)
+    ws = None
     while True:
         try:
             ws = websocket.create_connection(URL, timeout=10)
@@ -160,6 +185,14 @@ def read_stream():
                     # "streaming" = we rejoined a round in progress; anything else ("waiting",
                     # "preparing") means no round is running, so allow the long silence again.
                     in_round = msg.get("status") == "streaming"
+                    # Rejoined a round whose BOS we never saw: write a stand-in BOS so the consumer
+                    # knows the round_id. The data from before this point is lost; this only saves
+                    # the alerts from being rejected for a missing round_id.
+                    if in_round and msg.get("round_id") and msg["round_id"] != bos_round:
+                        bos_round = msg["round_id"]
+                        inbox.put(make_bos_from_hello(msg))
+                        stats["received"] = 0
+                        log(f"BOS missed: wrote a stand-in BOS for round {bos_round} from HELLO")
                     continue
 
                 inbox.put(raw)
@@ -167,6 +200,7 @@ def read_stream():
                     stats["received"] += 1
                 elif msg_type == "BOS":
                     in_round = True
+                    bos_round = msg.get("round_id")
                     # events_received must count this round only. If a previous round's EOS was
                     # missed, this producer is still running and the old count would carry over.
                     stats["received"] = 0
@@ -177,12 +211,16 @@ def read_stream():
                     return
 
         except websocket.WebSocketBadStatusException as e:
+            close_quietly(ws)
+            ws = None
             if e.status_code in (401, 403):
                 raise  # bad token, production run used, or production closed: stop
             log(f"refused ({e.status_code}), retrying")  # 409 or 503
             time.sleep(0.5)
         except (OSError, websocket.WebSocketException) as e:
             # Covers drops and timeouts. Retry right away: data sent while we're offline is lost.
+            close_quietly(ws)  # make sure the server sees the old connection as gone
+            ws = None
             log(f"connection lost ({type(e).__name__}: {e}), reconnecting")
             time.sleep(0.2)  # brief pause so a down server doesn't cause a tight retry loop
 
