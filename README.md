@@ -105,11 +105,11 @@ TTLs are real seconds. The `event_time` values (simulated time) are what the det
 
 **End of round.** The producer adds `events_received` (data messages it got from the WebSocket) to `EOS` and exits once Kafka has everything. The detector finishes the batch that contains `EOS`, decides any held suspects, and writes an `EOS` marker to `fraud-alerts` after the last alert. Patterns 2 and 3 check each swipe on arrival, so they have nothing left to flush. With one partition the marker comes after every alert, so when the sender reads it, detection is finished. It sends what is left, then posts `/submit`.
 
-**Dropped connections.** The stream cannot be replayed, so the producer reconnects immediately. It waits up to 120 seconds for silence before `BOS` and only 5 seconds during a round, because anything sent while a dead connection is still open is lost. Its `HELLO` status tells it which timeout applies.
+**Dropped connections.** The stream cannot be replayed, so the producer reconnects immediately. It waits up to 120 seconds for silence before `BOS` and only 5 seconds during a round, because anything sent while a dead connection is still open is lost. Its `HELLO` status tells it which timeout applies. The old socket is closed before each reconnect, so the server never sees two connections for one token. `BOS` is sent once and never replayed, so if the producer rejoins a round without having seen it, it writes a stand-in `BOS` (marked `"synthetic": true`) built from the `round_id` in the `HELLO`. That lets the alerts carry a `round_id` and be accepted, but whatever was sent before the rejoin is lost, so `events_received` will be lower than `EOS.total_events`.
 
 ## Logs
 
-Everything goes to `logs/` (mounted from the host, so it survives `docker compose down`):
+Everything goes to `logs/` (mounted from the host, so it survives `docker compose down`). The running totals in the first two files are the metrics log: they are written every 10 seconds, whether or not a round is running.
 
 | File | Contents |
 |---|---|
