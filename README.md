@@ -18,7 +18,7 @@ WebSocket -> producer -> Kafka "swipes" -> detector -> Kafka "fraud-alerts" -> a
 ## Requirements
 
 - Docker with Compose. Limit Docker to **2 CPUs and 4 GiB** (Docker Desktop: Settings, Resources. WSL2: `processors=2` and `memory=4GB` in `.wslconfig`, then `wsl --shutdown`).
-- `WS_TOKEN`, exported in your shell. The stack will not start without it.
+- `WS_TOKEN`, exported in your shell.
 - `NVIDIA_API_KEY`, exported in your shell. Optional: without it the note parser is switched off and pattern 1 alerts on shared cards.
 
 ```
